@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="es">
+ <head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20261201-22-fe74974","C":{"ABeeZee":"YADK31-VBBc,1","Abel":"YAHO2Ehol3g,0","Abhaya Libre":"YAFdJvwa-l0,0","Abril Fatface":"YACgEZbkUVE,0","Aclonica":"YAHO2OEKYj0,0","Acme":"YAHO2Gflqzo,0","Actor":"YAHO2N0IV_4,0","Adamina":"YAHO2Ko8ddg,0","Advent Pro":"YAFdJvNZdCk,0","Afacad":"YAHO2HaK_fU,0","Afacad Flux":"YAHO2DjbA6Y,0","Agrandir":"YAFdJpYuLss,0","Agrandir Grand":"YAFdJnQq22A,0","Aileron":"YAFdJn5d8s0,0","Akshar":"YAGWNF0jApg,0","akzidenz-grotesk":"YAFcfhwp99E,0","Alata":"YAD1aLikJo8,0","Albert Sans":"YAHO2HRfeh4,0","Alegreya":"YAFdJs07v-8,0","Alegreya Sans":"YAFdJvgJ5TU,0","Alegreya Sans SC":"YAFdJuaTEaM,0","Alegreya SC":"YACgEen8jXo,0","Aleo":"YAFdJg_txOU,0","Alex Brush":"YAE2gr0Mbng,0","Alexandria":"YAGVt-AWBcU,0","Alfa Slab One":"YACgEYS9sJU,0","Alice":"YALBszUSD-E,0","Alike":"YACgEdeqDWI,0","Allison":"YAG5KfE49h8,0","Allura":"YACgEap1YR0,0","Almarai":"YAFdJuZe0mI,0","Almendra":"YAHO2Dyhotk,0","Alumni Sans":"YAHO2DByoho,0","Alyamama":"YAHMLFefkMM,0","Amaranth":"YACgEaBTFMQ,0","Amatic SC":"YACgEbSBm0k,0","Amiri":"YAEWgjWFb1M,0","Amiri Quran":"YAHO2Enz6cg,0","Amita":"YADK309xYYo,1","Andika":"YACkoFAye4w,0","Anek Bangla":"YAGVuloYrvI,0","Anek Gujarati":"YAHO2NTD_LM,0","Anek Latin":"YAHO2C6lVnU,0","Anek Malayalam":"YAHO2JwdTAg,0","Anek Telugu":"YAHO2KVu8lI,0","Angsana New":"YAFcflTHDNQ,0","Anonymous Pro":"YACgEV9owk4,0","Antic":"YACgEeT8btw,0","Antic Didone":"YADK37j5kj0,0","Antic Slab":"YAHO2HJeTP0,0","Anton":"YACgEcYqQ-A,0","Antonio":"YAFdJjZxcpY,0","Anuphan":"YAHO2IhZ4E0,0","Anybody":"YAHO2MTsics,0","Aptos":"YAGi2jFvvq4,1","Arapey":"YADK32AK2Uk,1","Arbutus Slab":"YADK3z8rjvs,0","Architects Daughter":"YACgEc9BFCs,0","Archive":"YAD0s3O1iG4,1","Archivo":"YAHO2-t-jNE,0","Archivo Black":"YACgEZulLoA,0","Archivo Narrow":"YACgEa-oJH8,0","Aref Ruqaa":"YAHO2NMqGdM,0","Arial":"YAGyDvJ_4Ts,0","Arial Nova":"YAFcflVm6HM,0","Arima":"YAHMLEO2aZY,0","Arimo":"YACgEZ1cb1Q,0","Arsenal":"YADK3_DWcOc,0","Arsenal SC":"YAHO2BfKrb0,0","Arvo":"YACgEf17hXM,0","Asap":"YAFdJr0OaFw,0","Asap Condensed":"YAD1fmY3NpE,0","Assistant":"YAFdtfahXt8,0","Asul":"YAHO2ADJIM8,0","Athiti":"YAFdJnV1R9U,0","Atkinson Hyperlegible":"YAFge7Z-F6s,0","Atkinson Hyperlegible Mono":"YAHO2IygCXM,0","Atkinson Hyperlegible Next":"YAHO2IeQVB0,0","Audiowide":"YAHO2MsoafU,0","Avenir":"YAFcfmNq6UY,0","Average":"YAHO2OL2sMo,0","Azeret Mono":"YAHO2EIdDP0,0","B612":"YAD1b-1Hfc8,0","Bacasime Antique":"YAHO2JjJq4o,0","Bad Script":"YADK31ojH6A,1","Bagel Fat One":"YAFyG3A11Bw,0","Bai Jamjuree":"YAFdJjI5olU,0","Ballet":"YAGXhJ7-dYY,0","Baloo 2":"YAHO2IcQUcM,0","Baloo Bhai 2":"YAHO2IFnsSQ,0","Baloo Bhaijaan 2":"YAHO2NwTj3Y,0","Baloo Chettan 2":"YAHO2M8yj2k,0","Baloo Da 2":"YAHO2LicHPY,0","Baloo Paaji 2":"YAHO2NEYVDY,0","Baloo Tamma 2":"YAHO2H3zy38,0","Baloo Thambi 2":"YAHO2FzxyTU,0","Balsamiq Sans":"YAE3C_w4eo8,0","Bangers":"YAD5qTdjGKo,1","Barlow":"YAFdJsyuOPM,1","Barlow Condensed":"YAFdJljEuFc,0","Barlow Semi Condensed":"YAFdJu55qXI,0","Baskervville":"YAHO2JTYNKo,0","Be Vietnam":"YAFdJvSWHmc,0","Beau Rivage":"YAHO2NDDGu0,0","Bebas Neue":"YACgESME5ew,0","Belanosima":"YAHO2KW8vyU,0","Bellefair":"YADSJ8TFXwA,0","Belleza":"YADK3w_fTc4,0","Bellota Text":"YAHO2JzigLo,0","BenchNine":"YAHO2Gl7yMc,0","Bentham":"YADK3_BbjXo,0","Berkshire Swash":"YACgEa7uPMI,0","Besley":"YAHO2BTXWYc,0","Beth Ellen":"YAD1b5m4a2U,0","Bevan":"YACkoDaMIbc,0","Big Shoulders Display":"YAFdJs8L2aw,0","BioRhyme":"YAHO2OnVvkA,0","Birthstone":"YAGXhLyeE6I,0","Biryani":"YAFdtZ_PRAs,0","Bitter":"YACkoOF0Xck,0","BIZ UDPGothic":"YAGWY3VAK4Q,0","Black Mango":"YAFdJkJYP7I,1","Black Ops One":"YACgEaY4FIU,0","Blinker":"YAFdJoBYX9o,0","Bodoni Moda":"YAHO2C7VUJE,0","Boldonse":"YAHXbGMR2YM,0","Boogaloo":"YAHO2MTwH5g,0","Borel":"YAFyL1DOvfo,0","Bowlby One":"YAHO2EunPos,0","Bowlby One SC":"YAHO2J38FUs,0","Braah One":"YAHO2Ag4_wQ,0","Brake":"YAECFhPpDI8,0","Breathing":"YAEl409VGBQ,0","Bree Serif":"YACkoD1yZN0,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Bricolage Grotesque Condensed":"YAFyMaVjTlw,0","Brightwall":"YAEl49DnZBU,0","Browallia New":"YAFcf0GWFlE,0","Bruno Ace SC":"YAHO2BP7y3k,0","Bubblegum Sans":"YAHO2JdFc_U,0","Bungee":"YALBszL9wLA,0","Bungee Outline":"YALBsyhE_6k,0","Bungee Shade":"YACkoPYyrRk,0","Cabin":"YAFdJnEgsb0,0","Cabin Condensed":"YAHO2F-FVVw,0","Cairo":"YAFdtXpDzlQ,0","Cal Sans":"YAHO2GqQss4,0","Caladea":"YAD1hHx0kVU,0","Calibri":"YAFcfhdOoGk,0","Calistoga":"YAD1aIFxe3I,1","Cambria":"YAFcfgNlM2Y,0","Cantarell":"YAHO2LSCGX4,0","Canva Sans":"YAFdJjTk5UU,1","Canva Sans Display":"YAFTjyMT8Hc,0","Caprasimo":"YAHO2PYTkbo,0","Capriola":"YALBs4liG7k,0","Cardo":"YACkoGIT9qo,0","Carlito":"YACkoIZXsrc,0","Carter One":"YACgEZJ1Flw,0","Cascadia Code":"YAHO2TBzHlE,0","Cascadia Mono":"YAHO2QKvf6g,0","Castoro":"YAHO2cDcmVM,0","Catamaran":"YAFdJhPTLAc,0","Catchy Mager":"YAEZxhW1Plk,0","Caveat":"YALBs2ploWQ,0","Caveat Brush":"YALBs8ZVRhw,0","Cedarville Cursive":"YAHO2UrHGFQ,0","Century Gothic Paneuropean":"YAFcfhkwO-0,0","Chakra Petch":"YAD1fCkY3IQ,0","Changa":"YAFdJtbG8fw,0","Changa One":"YAHO2WdsbtM,0","Chango":"YADK37RW0po,0","Charis SIL":"YAGvf-G3GGU,0","Charm":"YAD1b_s4o-w,0","Chelsea Market":"YAHO2UOd5sY,0","Cherry Bomb One":"YAFyMfi5fyQ,0","Cherry Swash":"YAHO2RnHe3o,0","Chewy":"YACgEZfALnA,0","Chiron GoRound TC":"YAHO2Vkw-3A,0","Chivo":"YAHO2WvGfDs,0","Chivo Mono":"YAHO2Qd3y5g,0","Chocolate Classical Sans":"YAHO2Rxoh6A,0","Chonburi":"YALBsz_RTwU,0","Cinzel":"YACgEeV8bIQ,0","Cinzel Decorative":"YAEe9XbWpNs,0","Circe":"YAEw10H5958,0","Clear Sans":"YAFdJoLIdPI,0","Climate Crisis":"YAFdJnbiwgQ,0","Cocomat Pro":"YAFdJu9rg-E,0","Coiny":"YACkoOrpjtg,0","Comfortaa":"YAFdJoWmhxU,0","Comic Neue":"YAHO2VMiyZo,0","Comic Sans MS":"YAFcfvtOAUY,1","Coming Soon":"YACgEQDqBLk,0","Commissioner":"YAHO2RRI-KE,0","Concert One":"YAFyG1vOkaw,0","Consolas":"YAFcfu6YYdE,0","Cookie":"YAHO2TxA9Mk,0","Cooper Hewitt":"YAFdJsxY6B0,0","Corben":"YADK3waYnkQ,2","Cordia New":"YAFcf2VdcIk,0","Cormorant Garamond":"YAFdJhX-538,0","Cormorant Infant":"YAHO2cgbXjc,0","Cormorant SC":"YAFdJg7KuRM,0","Cormorant Unicase":"YAHO2b4ohVo,0","Cormorant Upright":"YAHO2ZEBi5c,0","Courgette":"YACgEU5nS9M,0","Courier New":"YAGzXiGs0_8,0","Courier Prime":"YAD1aFjegN8,0","Cousine":"YADK35VyDYU,0","Covered By Your Grace":"YAHO2drjx38,0","Crete Round":"YAHO2Uu9SvI,0","Crimson Pro":"YAFdJsEGkW0,0","Crimson Text":"YAHO2RsfBzg,0","Cuprum":"YACkoB3fESg,0","Cutive":"YADK334gwRI,0","Cutive Mono":"YAHO2cov6H4,0","Damion":"YAHO2SxDErM,0","Dancing Script":"YALBs2pfuW0,0","Darker Grotesque":"YAD1acp_tgc,1","David Libre":"YAFdJop2L90,0","DejaVu Sans":"YAFdtfpl0Yc,0","Delius":"YAHO2f1B8B4,0","Dhurjati":"YAHO2RElIME,0","Didact Gothic":"YALBs-mIj2o,0","DM Mono":"YAHO2SGpw0w,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Domine":"YAHO2bbCOA4,0","Dongle":"YAGXDU1dmuc,0","Doppio One":"YAHO2ckhWaI,0","Dosis":"YAFdte3F-n0,1","DotGothic16":"YAHO2fxQNHM,0","Droid Arabic Naskh":"YACkoKkaqXA,0","Droid Serif":"YACgEdYQidM,0","DynaPuff":"YAFyMRnxBDs,0","East Sea Dokdo":"YAHO2V39uyM,0","Eater":"YAHO2VpLF0c,0","EB Garamond":"YAFdJtfMD6Y,0","Economica":"YACgEeIOo5w,0","Eczar":"YAFdJrnVElk,0","Edo":"YADoUIDNzaE,1","Edu NSW ACT Cursive":"YAHO2UbwD8o,0","Edu SA Beginner":"YAHO2bMcrTo,0","El Messiri":"YAFdJoZarj8,0","Electrolize":"YAHO2RdxxhE,0","Elsie":"YAHO2XlmbCo,0","Encode Sans":"YAHO2R-vLyo,0","Encode Sans Condensed":"YAHO2RQWhbg,0","Epilogue":"YAHO2WWHRqI,0","Exo":"YAHO2c15ncY,0","Exo 2":"YAFdJor4M6A,1","Faculty Glyphic":"YAHO2ZuH1NQ,0","Fahkwang":"YAFdJp0SJos,0","Familjen Grotesk":"YAHO2ZriIzU,0","Fauna One":"YAHO2Y8x8zg,0","Faustina":"YAFdJnqy8Oc,0","feather":"YAFdJjALMPk,0","Figtree":"YAHO2b-mV7A,0","Finger Paint":"YADK3wExL94,0","Fira Code":"YAFdJsxBlTg,0","Fira Mono":"YAHO2bTKfjg,0","Fira Sans":"YAFdJnJKOPE,0","Fira Sans Condensed":"YAHMLJN-FcA,0","Fira Sans Extra Condensed":"YAHMLGqUb6Q,0","Fjalla One":"YAHO2VMyTKw,0","Fondamento":"YAHO2X_okmA,0","Forum":"YACgEcnnqB4,0","Fragment Mono":"YAHO2ZlYXZc,0","Francois One":"YADK3zbC6RM,0","Frank Ruhl Libre":"YAFdJiGIKxQ,0","Fraunces":"YAFdJpU7Kkk,0","Freckle Face":"YALBszwFbJg,0","Fredoka":"YACgEZml080,0","Freehand":"YACkoAZmUSg,0","Frutiger":"YAFcf7IGSfk,0","Fugaz One":"YAHO2f5L5K0,0","Funnel Display":"YAHO2TmVuEs,0","Funnel Sans":"YAHO2R0FK5U,0","Futura":"YAFcfgcNhWk,3","Gabarito":"YAHO2cD3JmI,0","Gaegu":"YAFdJj615Ls,0","Gamja Flower":"YADK39n_eyc,0","Gantari":"YAHO2WveuBo,0","Garamond":"YAFcfhlhK9c,0","Garet":"YAFdJi-0PQg,0","Gasoek One":"YAFyMaznfGo,0","Geist":"YAHO2SfKS30,0","Geist Mono":"YAHO2XOe8v8,0","Gelasio":"YAHO2e426-k,0","Gentium Book Plus":"YAHO2b-adyU,0","Gentium Plus":"YAGvf3_u0_Q,0","Geologica":"YAHMLpZ3y5c,0","Geom":"YAHMLFz7unQ,0","Georama":"YAHO21l9KR8,0","Georgia":"YAGzXkO0pEM,0","GFS Didot":"YADK39vXpyU,0","Gilda Display":"YADK34sD2QM,0","Gill Sans":"YAFcfnt9wqI,0","Gilroy":"YAFcf0f10mQ,0","Gistesy":"YAEEKKQrAAg,0","Glacial Indifference":"YACgETiWKS8,0","Gloock":"YAHO2WVhd0Q,0","Gloria Hallelujah":"YALBs50JjRs,0","Gochi Hand":"YACgEWWPgRQ,0","Gogol":"YAEw1oJoCwQ,0","Golden Hopes":"YAHNdVsGdn0,0","Goldman":"YAHO2TATES8,0","Golos Text":"YAHO2QlqAQk,0","Google Sans":"YAHO2dYZ4Uw,0","Google Sans Code":"YAHO2XdQwlA,0","Google Sans Flex":"YAHO2e8mtck,0","Gordita":"YAFdJpAlwLA,0","Gotham":"YAFcfr0ZwUA,0","Gotu":"YAEZNa_UrWs,0","Goudy Bookletter 1911":"YAHO2X7CqQQ,0","Gowun Batang":"YAGXDQtk-ic,0","Gowun Dodum":"YAGXDZ921io,0","Graduate":"YACgEajwz7Y,0","Grand Hotel":"YACgEckzDrA,0","Grandstander":"YAHO2bN2hd8,0","Gravitas One":"YAHO2WtqHRw,0","Great Vibes":"YACgEX27qLg,0","Grenze":"YAFdJpFWOZM,0","Grenze Gotisch":"YAHO2fI_o94,0","Gruppo":"YACgEbcz8MU,0","Gudea":"YAHO2WlVs30,0","Gugi":"YADK3-knzio,0","Hahmlet":"YAGXDTqs4Ac,0","Hammersmith One":"YACgEWNFnT4,0","Handlee":"YAHO2U9C-xI,0","Hanken Grotesk":"YAHO2VB9G0I,0","Heebo":"YAFdJqqaebw,0","Helvetica":"YAFcf7zkXN0,0","Helvetica Now Display":"YAFcfyB4XC8,0","Henny Penny":"YAHO2dlXoyw,0","Hepta Slab":"YAD1cDjjTFA,0","Hind Guntur":"YAFdJq1FbIc,0","Hind Madurai":"YAFdJtsMgQk,0","Hind Siliguri":"YAFdJodBWQk,0","Hind Vadodara":"YAFdJrnuAas,0","HK Grotesk":"YAFdJsjyMsM,0","Homemade Apple":"YADK3zBTjLs,0","Host Grotesk":"YAHO2VztvdY,0","Hubot Sans":"YAHO2cDVt0E,0","Huninn":"YAHO2dG1YxU,0","Ibarra Real Nova":"YAD1aDS1Jq8,0","IBM Plex Mono":"YAFdJkmvhGI,0","IBM Plex Sans":"YAFdJgT0SHI,0","IBM Plex Sans Arabic":"YAGVuEYCNg0,1","IBM Plex Sans Condensed":"YAFdJrPBof8,0","IBM Plex Sans JP":"YAGWY6rvaqo,0","IBM Plex Sans KR":"YAGXDbUrwEo,0","IBM Plex Sans Thai":"YAFdJkdZC28,0","IBM Plex Sans Thai Looped":"YAFdJui2sXU,0","IBM Plex Serif":"YAFdJt16xgA,0","IM Fell English":"YAHO2QB0QVo,0","IM Fell English SC":"YACgERmrc6I,0","IM Fell French Canon":"YAHO2bMvABs,0","Imbue":"YAGjgA104ww,0","Impact":"YAFcfnjI7Vk,0","Imperial Script":"YAHO2bXM53E,0","Inclusive Sans":"YAGzRvSP2H0,0","Inconsolata":"YAHO2SpO-5g,0","Indie Flower":"YAHO2aaUih8,0","Inria Sans":"YAHO2WaGA6A,0","Inria Serif":"YAD1aHa0r9w,0","Instrument Sans":"YAHO2bKyaSQ,0","Instrument Serif":"YAHFeOnZNEk,0","Intel One Mono":"YAHO2RYNRUQ,0","Inter":"YAFdJvSyp_k,3","Inter Tight":"YAHO2Wv04Hw,0","Istok Web":"YAHO2XNFLkI,0","Italiana":"YAHO2Toik_w,0","Italianno":"YADK33wZXP4,1","ITC Bauhaus":"YAFcfpZDFTo,0","Itim":"YAE0Z3ly4AQ,0","JA Jayagiri Sans":"YAEaXF9noCA,0","Jacques Francois":"YAHO2a5g66Q,0","Jersey 10":"YAHO2QXCPBA,0","Jersey 25":"YAHO2b0HdSo,0","JetBrains Mono":"YAFdJksXcAk,0","Jolly Lodger":"YAHO2U5HCA0,0","Josefin Sans":"YAFdJjvw9Ps,0","Josefin Slab":"YACgEQmaEIc,0","Jost":"YAHO2TSelXg,0","Jua":"YADK3-gZSDU,0","Judson":"YAHO2Te3_As,0","Julius Sans One":"YACgET-7cBI,0","Jura":"YAFdJmtyccY,0","K2D":"YAFdJm3q9Nw,0","Kadwa":"YALBswebFy8,0","Kaisei Decol":"YAGWY5xJxfk,0","Kalam":"YAFdJrEg2ic,0","Kalnia":"YAHO2ZebSDE,0","Kanit":"YAHO2TvSf7E,0","Kantumruy Pro":"YAHO2SVqwqY,0","Karantina":"YAHO2TVXfmM,0","Karla":"YAHO2V2NSXM,0","Kaushan Script":"YACgEbGmrJs,0","Khand":"YAFdJm18w3g,0","Khula":"YAFdJvaOkWI,0","Kiwi Maru":"YAFdJmm1njU,0","Klee One":"YAHO2dadxts,0","Knewave":"YACgEYSBEEA,0","Kodchasan":"YAFdJmfmzeo,0","Kosugi Maru":"YAEhL82apSM,0","Kreon":"YAHO2b-Z620,0","Kristi":"YAHO2bHz8po,0","Krona One":"YAHO2byEKN4,0","Krub":"YAFdJl9ACwk,0","Kufam":"YAGVuJN9X7k,0","Kulim Park":"YAHO2VNx1jc,0","Kumbh Sans":"YAHO2UjzjpM,0","La Belle Aurore":"YAHO2QKdLHU,0","Lalezar":"YACkoB188Y0,0","Lancelot":"YADK4HPrVfg,0","Lateef":"YADSJ_Lazxc,0","Lato":"YAFdJuFCnaw,0","LazyDog":"YAEK94THsCY,1","League Gothic":"YACgEZ1OEPI,0","League Spartan":"YACgEcnJpjs,0","Leckerli One":"YAGX4ddZAAg,0","Lemonada":"YAFdtQVfQCk,0","Lexend":"YAHO2SCkHoU,0","Lexend Deca":"YAD9UdTHECk,0","Lexend Exa":"YAD9UUZHL7I,0","Lexend Giga":"YAD9UYAqrOc,0","Lexend Mega":"YAD9UdrjgZw,0","Lexend Peta":"YAD9UbAW09Y,0","Lexend Zetta":"YAD9UYrErMw,0","Liberation Sans":"YACkoCpVbHs,0","Libertinus Sans":"YAHMLfZwtOs,0","Libre Baskerville":"YACgEUFdPdA,0","Libre Bodoni":"YAHO2fbN094,0","Libre Caslon Display":"YAHO2XhLmt0,0","Libre Caslon Text":"YAHO2USylHk,0","Libre Franklin":"YAFdJr3SNlU,1","Lilita One":"YACgEblklxo,0","Limelight":"YACgEUpkTXE,0","LINE Seed JP":"YAHO2d8yXa4,0","Literata":"YAD1b0SpOHQ,0","Literaturnaya":"YAEw2PHBjL0,0","Livvic":"YAFdJiLU_Ko,0","Lobster":"YAD8SnSjSFI,0","Lobster Two":"YACgEesdoec,0","Londrina Solid":"YAFdJnyMeQE,0","Lora":"YACgEXvxf8Q,0","Love Ya Like A Sister":"YAHO2WqclmE,0","Lovelace Text":"YAEp6DuM3Gw,0","Lucida Console":"YAFcfpZCfh8,0","Luckiest Guy":"YADK4PnlFRs,0","Lusitana":"YAHO2SveFfM,0","Luxurious Script":"YAGXhP81m8s,0","LXGW WenKai TC":"YAHO2ehQ5_o,0","M PLUS 1p":"YAHO2fozO7I,0","M PLUS 2":"YAHO2RUGZcQ,0","Ma Shan Zheng":"YAD1b3yES34,0","Mada":"YAFd-HxC1Y0,0","Maitree":"YAFdJh4v5pY,0","Mali":"YAFdJh7OuNE,0","Mangal":"YAFcf3pCl6E,0","Manrope":"YAHO2b2feC4,0","Mansalva":"YAD1aZCCYU8,1","Manuale":"YAHO2XO6VM0,0","Manufacturing Consent":"YAHO2Tdy8YQ,0","Marcellus":"YADK4L2nGbg,0","Marck Script":"YALBs9DBETo,0","Marhey":"YAGVt3FsiJE,0","Martel":"YAFdtY7FRH8,1","Martel Sans":"YAFdJnFZE_o,0","Martian Mono":"YAHO2YhUMkk,0","Mate":"YAHO2eaPuMk,0","Maven Pro":"YAFdJgCyb_c,0","Mea Culpa":"YAHO2UQx4WU,0","MedievalSharp":"YAHO2XoH9qQ,0","Megrim":"YACgEQu0pLY,0","Meiryo":"YAGmJPEz0BM,0","Merienda":"YAGXhISLJkY,0","Merriweather":"YACgEXvHxxs,0","Merriweather Sans":"YAFdJorZgto,1","Metal Mania":"YAHO2RakMsk,0","Metamorphous":"YAHO2VZfQ20,0","Metropolis":"YAD02dnyUJ4,1","Michroma":"YADK4IYX8vY,0","Miriam Libre":"YADK4A2U8KA,0","Mitr":"YAFdJh-DKf0,0","Mochiy Pop One":"YAGWZBVNvyY,0","Modak":"YALBs_cEz8M,0","Mogra":"YACkoLlIQu0,0","Mohave":"YAHO2a-kB9g,0","Momo Trust Sans":"YAHO2WLKNS0,0","Mona Sans":"YAHO2XGz2BM,0","Monda":"YADK34lACd0,1","Monoton":"YALBs_hWWG8,0","Monsieur La Doulaise":"YAHO2ZDmLzM,0","Mont":"YAFdJgul-2U,0","Montserrat":"YAFdtQi73Xs,0","Montserrat Alternates":"YAHO2d5URdI,0","Monument":"YAFdJgp7PFE,0","Mooli":"YAHO2QudnvU,0","More Sugar":"YAFdJkVWBPo,1","Moul":"YADK4IOwXpw,0","Mountains of Christmas":"YAHO2f6R-YA,0","Mozilla Headline":"YAHO2ZZLh-k,0","Mr Dafoe":"YACgEbw4BXM,0","Mrs Saint Delafield":"YAHO2Tnt53k,0","Ms Madi":"YAHO2SBc4rI,0","Mukta":"YAFdJjsZaSM,0","Mukta Mahee":"YAFdtVEME6c,0","Muli":"YAFdtZAC0Mk,0","Mulish":"YAHO28rytyw,0","Muller":"YAFdJriKtFM,0","Nanum Myeongjo":"YAFdJqiu4VY,0","Neucha":"YAEkTBQffFg,0","Neue Machina":"YAFdJl3zAt0,0","Neue Montreal":"YAFdJqX996o,0","Neuton":"YAFdtcDBvdA,0","New Rocker":"YAHO2YI8rWg,0","News Cycle":"YACkoEMGWek,0","Newsreader":"YAHCYkWCns8,0","Niramit":"YAFdJhxYZW4,0","Nirmala UI":"YAFcf161eM0,0","Nixie One":"YACgEUtNgZc,0","Nosifer":"YAHO2cgIgOc,0","Nothing You Could Do":"YAHO2WqRm_c,0","Noticia Text":"YACkoDm0xlE,0","Noto Color Emoji":"YAGumpcTCok,0","Noto Kufi Arabic":"YACkoGW2dTA,0","Noto Naskh Arabic":"YACkoI8Oj1c,0","Noto Nastaliq Urdu":"YAGU_Q5u0w4,0","Noto Sans":"YACkoCjjZNk,0","Noto Sans Armenian":"YACkoI5u7HA,0","Noto Sans Balinese":"YAHO21bV1BM,0","Noto Sans Batak":"YAHO23YQ0_M,0","Noto Sans Bengali":"YAFdJjnhMdI,0","Noto Sans Canadian Aboriginal":"YAHK3L_wQZM,0","Noto Sans Display":"YAHO2eyZBeY,0","Noto Sans Egyptian Hieroglyphs":"YAHO2Tb1y28,0","Noto Sans Ethiopic":"YAHO20DfUMM,0","Noto Sans Georgian":"YACkoFKxqWs,0","Noto Sans Gujarati":"YACkoEDaawU,0","Noto Sans Gurmukhi":"YACkoNT6NTg,0","Noto Sans HK":"YAHO2fCytzw,0","Noto Sans Javanese":"YACkoNo3Bcw,0","Noto Sans JP":"YAFdJiHXlcI,0","Noto Sans Kannada":"YACkoIujelo,0","Noto Sans Khmer":"YACkoFdRIJM,0","Noto Sans KR":"YAGsojZj-RQ,0","Noto Sans Lao":"YAHO2f6jVpw,0","Noto Sans Lao Looped":"YAHO2TSQjpA,0","Noto Sans Malayalam":"YACkoMzSo98,0","Noto Sans Mono":"YAHO2TFVtN0,0","Noto Sans Myanmar":"YACkoPHEdMk,0","Noto Sans Oriya":"YAHO2TmiA1I,0","Noto Sans SC":"YAHO2hDCDFM,0","Noto Sans Sinhala":"YACkoJiU_Ak,0","Noto Sans Symbols":"YAHO2n0Zh0w,0","Noto Sans Tamil":"YAHO2r9jkew,0","Noto Sans TC":"YAHO2pzGHBE,0","Noto Sans Telugu":"YAHO2uFAQs4,0","Noto Sans Thaana":"YAHO2-c-brc,0","Noto Sans Thai Looped":"YAFdJqlG6-E,0","Noto Serif":"YACkoGNq-XY,0","Noto Serif Bengali":"YAGVuu_j8c8,0","Noto Serif Devanagari":"YAGWNWUpY9s,0","Noto Serif Display":"YAFdJllHsUM,0","Now":"YAFdJrJllfA,0","Numans":"YAHO2nkeXPA,0","Nunito":"YAFdJoNRMmU,1","Nunito Sans":"YAFdtQJYB9w,1","Odibee Sans":"YAD1aGo16Go,0","Old Standard TT":"YAHO2lhtDcg,0","Oleo Script":"YACgEQQ14jI,0","Onest":"YAHO2kaArOY,0","Open Sans":"YAFdJt8dAY0,1","Open Sans Condensed":"YAD7Rf0lmm4,1","Open Sans Hebrew":"YAFdJlARYMY,0","Optima":"YAFcf0Fltlg,0","Oranienbaum":"YALBs0MvhmA,0","Orbit":"YAFyMQm0Z54,0","Orbitron":"YAHO2tXXH_o,0","Oswald":"YACgEQY10lw,0","Outfit":"YAHO2nVlg14,0","Overpass":"YAFdJhmdIMM,1","Overpass Mono":"YAHO2kkv44I,0","Ovo":"YADK4JHqBpg,0","Oxanium":"YAHO2kINDn0,0","Oxygen":"YAHO2nOU31A,0","Pacifico":"YADLjORQ1u4,0","Padauk":"YACkoMjU4UU,0","Palanquin":"YAFdJkUV3N4,0","Palatino":"YAGLy64uiS8,4","Pangolin":"YADK4DH4-fM,0","Panton":"YAFdJg3DcRA,0","Parisienne":"YACgERSYqTw,0","Parkinsans":"YAHO2j-ZSEo,0","Passion One":"YAFdJo9cFec,0","Pathway Extreme":"YAHO2h3f3W0,0","Pathway Gothic One":"YACkoMQo7Mc,0","Patrick Hand":"YAHO2swKcgg,0","Patrick Hand SC":"YAHO2qmdhTY,0","Patua One":"YAHO2qRZWLE,0","Paytone One":"YALBs8J6By4,0","Perandory SemiCondensed":"YAFJsrsM0TY,0","Permanent Marker":"YACgEcB-r-s,0","Petit Formal Script":"YALBsw8cs24,0","Petrona":"YADK4PUbnVg,1","Philosopher":"YAEkTCvkg7Q,0","Phudu":"YAHO2vkIQEo,0","Ping":"YAEYXSRnkF0,0","Pinyon Script":"YACgEQzTJgs,0","Pirata One":"YALBs3j2Xx0,0","Pixelify Sans":"YAHO2v5ARTA,0","Play":"YADK4EFto8o,0","Playball":"YAHO2hWLQJ0,0","Playfair Display":"YAFdJhem5V8,1","Playfair Display SC":"YACgESE7eJQ,0","Playpen Sans":"YAGLNo9uX4s,1","Playwrite BR":"YAGNffc3m80,0","Playwrite ES":"YAHO202sEvg,0","Playwrite ID":"YAHO27jDFoE,0","Playwrite NZ Basic":"YAHO26KONyE,0","Playwrite VN":"YAHO2_bSM7Y,0","Plus Jakarta Sans":"YAHO2gdhi18,0","Poiret One":"YAHO2nweLas,0","Pontano Sans":"YAHO2t91rWw,0","Poppins":"YAFdJjbTu24,1","Potta One":"YAFShf6np94,0","Pragmatica":"YAEw1pyVaO0,0","Prata":"YACgES4qGnk,0","Press Start 2P":"YAFyGr-8pmQ,0","Pridi":"YAFdJmJ3gqA,0","Prompt":"YAFdJmA6sOY,0","Protest Riot":"YAGXhAFSAis,0","Proxima Nova":"YAFcfjveRFU,0","Proxima Nova Condensed":"YAFcfiSm_SA,0","Proza Libre":"YAHO2nv0NKc,0","PT Mono":"YAHO2lnK_7w,0","PT Sans":"YACgEYbsV-E,0","PT Sans Caption":"YAHO2oZpTQc,0","PT Sans Narrow":"YAHO2glZymI,0","PT Serif":"YACgEcU7Qg4,0","Public Sans":"YAFdJj8NdaU,1","Pyidaungsu":"YACkoGGC7sA,0","Quantico":"YAHO2me4bVc,0","Quattrocento":"YACgEcL5b3s,0","Quattrocento Sans":"YAHO2vuaC0Y,0","Questrial":"YADK4LSvvyE,1","Quicksand":"YAFdJpYtCxE,1","Racing Sans One":"YACgEbcqMPM,0","Radio Canada":"YAHO2qxyljs,0","Radio Canada Big":"YAHO2r7P8wg,0","Radley":"YADK4O60vp0,0","Rajdhani":"YAFdJoWaWgo,0","Rakkas":"YALBs9kmKNE,0","Raleway":"YAFdJhmxbVQ,1","Ramabhadra":"YACkoN_hhSs,0","Rammetto One":"YAHO2nAqWuQ,0","Rasa":"YAFdJg-9rGY,0","Readex Pro":"YAGVt3RBO3c,0","Recoleta":"YAFcf2ThYuU,2","Recursive":"YAHO2oZn01g,0","Red Hat Display":"YAD1bzs0p0Y,0","Red Hat Mono":"YAHO2gB0kV8,0","Red Hat Text":"YAHO21kkNWg,0","Reddit Sans":"YAHO2kKAR-8,0","Reem Kufi":"YADSJ0ceOYQ,0","Reenie Beanie":"YAHO2s4qTnk,0","Reggae One":"YAFyL1F3Y-4,0","Rethink Sans":"YAHO2q9_FzY,0","Righteous":"YAHO2oo4-So,0","Road Rage":"YAHO2o82hA4,0","Roboto":"YACgEev4gKc,0","Roboto Condensed":"YACgEan-tYE,0","Roboto Flex":"YAHO2nqK4E8,0","Roboto Mono":"YAFdJkvp3-k,0","Roboto Slab":"YAFdJswIKAg,0","Rochester":"YAHO2kOZ9jU,0","Rock Salt":"YAHO2vFSVxE,0","Rockwell":"YAFcfyVZnN0,0","Rockwell Condensed":"YAFcf0bsook,0","Rokkitt":"YAFdJnlBl3o,0","Ropa Sans":"YACkoCA_LhY,0","Rowdies":"YAFyL2wl4FI,0","Rozha One":"YACkoMIfZVA,0","Rubik":"YAFdJsMWVVc,0","Rubik Dirt":"YAFyHRD_ZDY,0","Rubik Glitch":"YAFyL0Ap4GM,0","Rubik Mono One":"YAHO2qtMuC0,0","Rubik Wet Paint":"YAHO2mLD_X0,0","Ruda":"YAFdJuuBNyM,1","Rufina":"YADK4FKO8Lg,0","Ruwudu":"YAGVt1otBOY,0","Rye":"YACgEdQP21k,0","Sacramento":"YACgEf5ivwU,0","Saira":"YAFdJk33d3s,0","Saira Condensed":"YAFdJuBuAxg,0","Saira Extra Condensed":"YAFdJiQUvWc,0","Saira Semi Condensed":"YAHO2gfd5g8,0","Saira Stencil One":"YAD1aV1l2HE,0","Sanchez":"YACgEbBJLy8,0","Sancreek":"YALBsyHedNY,0","Sansation":"YAFdJglRFbg,0","Sarabun":"YAFdJssSnME,0","Sarala":"YADK4LF5xeY,0","Satisfy":"YACgEf5XTk0,0","Sawarabi Mincho":"YAD1faq7yjk,0","Scheherazade New":"YAHO2sxcjiY,0","Schibsted Grotesk":"YAHO2sWydRk,0","Schoolbell":"YACgEZHPKsk,0","Segoe Script":"YAF3uTF1s5I,0","Segoe UI":"YAHNdRD1Klw,0","Sen":"YAHO2h5vrRE,0","Shadows Into Light":"YAHO2tztN1k,0","Shadows Into Light Two":"YACgEVD67CI,0","Shantell Sans":"YAFyGytbxDc,0","Share Tech":"YAHO2q4NPs0,0","Share Tech Mono":"YAHO2oHio98,0","Shippori Mincho":"YAGWZNRJkO8,0","Shippori Mincho B1":"YAGWZJnXF8c,0","Short Stack":"YAHO2lg7AII,0","Shrikhand":"YACkoEA0Kc0,0","Signika":"YACgEfiK7GI,0","Signika Negative":"YAHO2rWYEng,0","Silkscreen":"YAHO2rdlQ_o,0","Simonetta":"YADK4LfzWNc,0","Single Day":"YAGXDZBCspk,0","Sintony":"YAHO2kIBPTg,0","Sirivennela":"YAHO2ougDr8,0","Skranji":"YAHO2uPivlQ,0","Slabo 13px":"YAHO2hvaP1I,0","Slabo 27px":"YAHO2n--yeE,0","Slackey":"YAHO2iIaL7o,0","Smooch Sans":"YAHO2tPdb20,0","Snell Roundhand":"YAFcf-RMpoo,0","Sniglet":"YACgEUJSCy8,0","Sofia":"YAHO2kq3qHg,0","Sofia Sans":"YAHMLUINeco,0","Sofia Sans Condensed":"YAHMLQmSo-Y,0","Sofia Sans Extra Condensed":"YAHMLV0fp0c,0","Solway":"YAD1fewp_mA,3","Song Myung":"YADK4PZtE24,0","Sora":"YAHO2rDTR1E,0","Sorts Mill Goudy":"YADK4Fi0R2c,0","Source Code Pro":"YAHO2tzIJbg,0","Source Han Serif JP":"YAFdJgMJ6Bo,0","Source Sans 3":"YAG4lO1Mj10,0","Source Sans Pro":"YACgEQzTv38,0","Source Serif Pro":"YACgEfdj394,0","Space Grotesk":"YAHO2sjPCSM,0","Space Mono":"YADW1-vpsoc,0","Special Elite":"YACgEYVlm9Q,0","Special Gothic Expanded One":"YAHO2oaS0m0,0","Spectral":"YAHO2rVUHIM,0","Spectral SC":"YAHO2gamQtc,0","Spline Sans":"YAHO2rZC9CE,0","Squada One":"YADK4PDlAAM,0","Sriracha":"YALBs4sJbXs,0","Staatliches":"YAD1bzJCL-s,0","Stack Sans Headline":"YAHO2n0Qv4w,0","Stardos Stencil":"YADK4Mu_Xj0,1","STIX Two Text":"YAHO2joycuk,0","Style Script":"YAGLy2PgdK0,0","Sue Ellen Francisco":"YADK4OIbCxo,0","Suez One":"YACkoJMi7_c,0","Sunflower":"YAFdJtJhp3I,1","Suranna":"YADK4MB5J7A,0","SUSE":"YAHO2pLixnA,0","Syncopate":"YAHO2iXpgDY,0","Syne":"YAHML9oLRPc,0","Tahoma":"YAFcfipOFgg,0","Tajawal":"YAFdJg45t1g,0","TAN Meringue":"YAEwfQVqdIo,0","TAN Nimbus":"YAEwfdrEBqg,0","Tangerine":"YADK4L8oUVI,0","TASA Orbiter":"YAHO2umh_2o,0","Taviraj":"YAFdJjquxqU,0","Teko":"YAFdJsF6lbU,0","Tektur":"YAHMLdkk1tM,0","Telegraf":"YAFdJvl8raw,1","Tenor Sans":"YACgEVY5j_w,0","TH Sarabun New":"YACkoFu1RUU,0","The Seasons":"YAFdJnPX3ZE,0","The Youngest":"YAEtfuYOYZQ,1","thongterm":"YAHQupn3T8Q,0","TikTok Sans":"YAHO2of1C4s,0","Tilt Neon":"YAHO2vo8k8w,0","Tilt Warp":"YAHO2uqld84,0","Times":"YAGzXW3gftg,0","Times New Roman":"YAGzXW3gftg,0","Tinos":"YACkoJyNZF4,0","Tiro Bangla":"YAGVuiG7jnE,0","Tiro Devanagari Hindi":"YAGWNCjUq0o,0","Tiro Devanagari Marathi":"YAGWNO-IVTE,0","Tiro Devanagari Sanskrit":"YAGWNHzN1is,0","Tiro Telugu":"YAHO2nlia1k,0","Titan One":"YAHO2v8eA3A,0","Titillium Web":"YAFdtTOE9xo,0","Tomorrow":"YAFdJlW65k4,0","Traditional Arabic":"YAGLszSchGc,0","Trebuchet MS":"YAFcfrglpVA,0","Trirong":"YAFdJkEiIOI,0","Trocchi":"YACgEV-yq04,0","TT Backwards Script":"YAEnTERS7-o,0","TT Commons Pro":"YAEnTI0o408,0","TT Norms":"YAFdJoYMYSc,0","Turret Road":"YAHO2pKQLYQ,0","Ubuntu":"YACgERDU--Q,0","Ubuntu Condensed":"YAHO2nCaahY,0","Ubuntu Mono":"YAHO2g6B-Uo,0","Ubuntu Sans":"YAHO2kypvWc,0","Ultra":"YACgEWHSPx0,0","Unbounded":"YAHO2rkdmWY,0","Uncial Antiqua":"YAHO2gmfDAs,0","Unica One":"YALBs74Pdjc,0","UnifrakturCook":"YAHO2srzKxY,0","UnifrakturMaguntia":"YACgEZRHDPA,0","Unna":"YADK4PtOh7E,0","Urbanist":"YAHO2o1IFy0,0","Varela":"YAHO2gPi4IU,0","Varela Round":"YALBs2IK6rw,0","Vazir":"YAFdJkYF8Mg,0","Vazirmatn":"YAHO2z1lH5c,0","Verdana":"YAGzXTctYtQ,0","Verdana Pro":"YAFcf0Q1_fs,0","Vidaloka":"YACgEdRnAX0,0","Viga":"YAHO2v8Lzbg,0","Vivaldi":"YAFcf2k4GUc,0","Volkhov":"YAHO2uWq-qg,0","Vollkorn":"YAFdJli9wSA,0","VT323":"YACgEYI9BCI,0","Walter Turncoat":"YADK4Mm5Elo,0","WindSong":"YAGXhGUyKSQ,0","Wix Madefor Display":"YAHO2o-Qfis,0","Wix Madefor Text":"YAHO2rU16Qc,0","Work Sans":"YAGXhLOKv44,0","Xanh Mono":"YAHO2pYt2v0,0","Yaldevi":"YAHO2l1R4xo,0","Yanone Kaffeesatz":"YAFdtbpuM0E,0","Yantramanav":"YAFdJuZAcfY,0","Yatra One":"YACkoJ228Ho,0","Yellowtail":"YACgEYG4kG4,0","Yeon Sung":"YADK37OOtIA,0","Yeseva One":"YALBs4GWnJw,0","Yesteryear":"YALBs99Qer0,0","Ysabeau":"YAHMLjcdG48,0","Ysabeau Office":"YAHO2uUYDYI,0","Yuji Boku":"YAFGHcN5e_Y,0","Yuji Mai":"YAFGHYm9K5k,0","Yuji Syuku":"YAFFjuwaUks,0","Yusei Magic":"YAEhL8RNAMk,0","Zain":"YAHO2lC1Xkw,0","Zalando Sans":"YAHO2k5OK-M,0","Zalando Sans Expanded":"YAHO2h6OPds,0","ZCOOL KuaiLe":"YAD1b3Joj4Y,0","ZCOOL XiaoWei":"YAD1b1xytFY,0","Zen Antique Soft":"YAHO2k9Rm_4,0","Zen Kaku Gothic Antique":"YAHO2u8F_xk,0","Zen Kaku Gothic New":"YAHO2tS_yps,0","Zen Kurenaido":"YAFKDpCxcZ8,0","Zen Maru Gothic":"YAFdJgMrcdw,0","Zen Old Mincho":"YAHO2tMwaEs,0","Zeyada":"YAHO2lP62P0,0","Zilla Slab":"YAFdJpPotmI,0","궁서체":"YAGNIIhCWnU,2"},"D":"index.html"}');</script><script src="/_sdk/28c2caf43197639d.telemetry_sdk.js" integrity="sha512-U5OepCY3VPmckKiv1DyEM/h0yleUpX3NVcFWwIzOV2CMxEOzeCnXV5v+Q8I1CBgRIbQqTq1/pOF+fCu+gJ187Q=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>24 días, 24 sorpresas — Para Angie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Fredoka:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root{--pine:#103b32;--deep:#092c27;--cream:#fff9e9;--gold:#ffcf59;--red:#e9514e;--mint:#98dfb7}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--deep);color:var(--cream);font-family:"DM Sans",sans-serif;min-width:320px}
+    button,input,select,textarea{font-family:"DM Sans",sans-serif}
+    :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    [hidden]{display:none!important}
+    .page{position:relative;overflow:hidden;min-height:100vh;background:radial-gradient(circle at 50% 6%,#1c5a4c 0%,#103b32 43%,#092c27 100%)}
+    .page:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1.5px,transparent 1.5px);background-size:67px 72px}
+    .topbar{max-width:1200px;margin:auto;padding:26px 32px;display:flex;justify-content:space-between;align-items:center;gap:14px;position:relative;z-index:1}
+    .brand{display:flex;align-items:center;gap:10px;font-family:"Fredoka",sans-serif;font-size:19px;font-weight:600}
+    .brand-mark{display:grid;place-items:center;width:35px;height:35px;border-radius:11px;background:var(--red);transform:rotate(-9deg);box-shadow:0 4px 0 #a43138}
+    .brand-mark svg{width:19px;height:19px;transform:rotate(9deg)}
+    .top-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+    .top-pill{border:1px solid #ffffff46;border-radius:100px;padding:9px 16px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#ffeaa9}
+    .small-button{border:1px solid #ffe6a181;background:#fff9e917;color:#fff5d9;border-radius:100px;padding:9px 14px;font-size:12px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+    .small-button:hover{background:#fff9e92b}
+    .small-button svg{width:15px;height:15px}
+    main{position:relative;z-index:1}
+    .hero{text-align:center;padding:34px 20px 26px;position:relative}
+    .eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid #f9da8c75;background:#f8d67016;border-radius:30px;padding:9px 17px;color:#ffe6a1;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-family:"Fredoka",sans-serif;font-size:clamp(48px,7.6vw,100px);line-height:.98;letter-spacing:-.045em;margin:24px auto 14px;max-width:950px;font-weight:700;text-shadow:0 6px 0 #072a264d}
+    h1 span{color:var(--gold)}
+    .subtitle{font-size:clamp(17px,2vw,23px);margin:0;color:#ddf2e6;font-weight:500}
+    .recipient{display:inline-block;margin-top:18px;color:#ffe5aa;font-family:"Fredoka",sans-serif;font-size:19px}
+    .hero-deco{position:absolute;font-size:42px;filter:drop-shadow(0 8px 4px #05251e55);user-select:none}
+    .deco-left{left:8%;top:48%;transform:rotate(-15deg)}.deco-right{right:9%;top:28%;transform:rotate(13deg)}
+    .music-bar{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin:24px auto 0;color:#e7f5e9;font-size:13px}
+    .music-bar button{border:0;border-radius:100px;background:var(--gold);color:var(--deep);padding:10px 17px;font-weight:800;cursor:pointer}
+    .status{max-width:860px;margin:18px auto 31px;padding:17px 24px;border:1px solid #f9e7b650;background:#fff7df15;border-radius:18px;display:flex;align-items:center;justify-content:center;gap:12px;text-align:center;font-size:14px;color:#fff4d7}
+    .status svg{width:18px;height:18px;flex:none;color:var(--gold)}
+    .status.error{border-color:#ffc1b6;color:#ffe0d9}
+    .status button{background:var(--gold);color:var(--deep);border:0;padding:7px 12px;border-radius:9px;font-weight:800;cursor:pointer}
+    .calendar-section{max-width:1130px;margin:auto;padding:0 28px 86px}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:0 0 20px}
+    h2{font-family:"Fredoka",sans-serif;font-size:27px;letter-spacing:-.02em;margin:0}
+    .section-head p{font-size:13px;color:#b9d9cd;margin:5px 0 0}
+    .legend{display:flex;gap:15px;flex-wrap:wrap;color:#d5e8dc;font-size:12px;font-weight:700}
+    .legend span{display:flex;align-items:center;gap:6px}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;background:#c7d6cc}.dot.open{background:var(--gold)}.dot.today{background:var(--mint)}
+    .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:15px}
+    .door{border:0;position:relative;overflow:hidden;min-height:155px;border-radius:17px;padding:15px;text-align:left;color:white;cursor:pointer;isolation:isolate;box-shadow:0 7px 0 #071f1c87,0 14px 20px #041d1a33;transition:transform .22s,box-shadow .22s}
+    .door:hover{transform:translateY(-5px) rotate(-1deg);box-shadow:0 12px 0 #071f1c87,0 19px 22px #041d1a55}
+    .door:active{transform:translateY(2px);box-shadow:0 3px 0 #071f1c87}
+    .door:before{content:"";position:absolute;inset:8px;border:1.5px dashed #ffffff70;border-radius:12px;pointer-events:none}
+    .door:after{content:"";position:absolute;width:110px;height:110px;border-radius:50%;background:#fff4;right:-53px;top:-56px;z-index:-1}
+    .door.red{background:#d94d4b}.door.green{background:#348b68}.door.blue{background:#60afd0}.door.gold{background:#e5ad42;color:#163a32}
+    .door.gold:before{border-color:#16423780}
+    .door-number{display:block;font-family:"Fredoka",sans-serif;font-size:58px;line-height:1;font-weight:700;letter-spacing:-.06em}
+    .door-icon{position:absolute;right:17px;bottom:15px;font-size:28px;transform:rotate(11deg);filter:drop-shadow(0 3px 1px #0002)}
+    .door-label{position:absolute;left:17px;bottom:17px;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    .door.locked{filter:saturate(.72)}.door.locked .door-number{opacity:.83}
+    .door.available{animation:glow 2.5s ease-in-out infinite;outline:3px solid #ffdf79;outline-offset:3px}
+    .door.opened .door-label{background:#fff9e9;color:#174536;border-radius:20px;padding:5px 8px;left:14px;bottom:13px;letter-spacing:.04em}
+    .door.opened .door-icon{font-size:24px}
+    .door.final{background:linear-gradient(135deg,#f7cf62,#ec9f42 70%,#e06e4d);color:#173d31}
+    .door.final:after{background:#fff7}
+    @keyframes glow{50%{box-shadow:0 7px 0 #071f1c87,0 0 27px #ffd46d9c}}
+    .footer{text-align:center;padding:0 20px 42px;color:#b3d4c7;font-size:13px;position:relative;z-index:1}.footer strong{color:#ffe29a}
+    .toast{position:fixed;z-index:40;left:50%;bottom:24px;transform:translate(-50%,120px);background:#fff9e9;color:#164334;border-radius:14px;padding:14px 20px;box-shadow:0 12px 40px #001a16a8;font-weight:800;text-align:center;max-width:min(90vw,480px);transition:transform .3s;pointer-events:none}.toast.show{transform:translate(-50%,0)}
+    .overlay{position:fixed;inset:0;background:#031d19c9;z-index:20;display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(6px)}.overlay.show{display:flex}
+    .surprise,.editor{position:relative;background:#fff9e9;color:#183e35;border-radius:27px;padding:38px;width:min(100%,510px);max-height:90vh;overflow:auto;box-shadow:0 24px 0 #e9ae53,0 35px 70px #0008;animation:pop .45s cubic-bezier(.2,1.4,.35,1)}
+    .surprise{text-align:center}.editor{width:min(100%,720px)}
+    @keyframes pop{from{opacity:0;transform:scale(.65) rotate(-7deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+    .close{position:absolute;right:16px;top:16px;background:#e9eadf;border:0;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;cursor:pointer;color:#173d32}.close svg{width:18px;height:18px}
+    .surprise-emoji{font-size:61px;display:block;margin:6px auto 10px;animation:bounce .75s ease both}
+    @keyframes bounce{50%{transform:translateY(-14px) rotate(10deg)}}
+    .surprise-kicker{color:#b75c45;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+    .surprise h2{font-size:clamp(29px,6vw,39px);margin:10px 0 13px;line-height:1.1}
+    .surprise p{font-size:17px;line-height:1.6;margin:0 0 19px;white-space:pre-line}
+    .surprise img{width:100%;height:195px;object-fit:cover;border-radius:15px;margin:0 0 18px}
+    .surprise .note{background:#e9f3dd;padding:15px;border-radius:13px;font-size:14px;font-weight:700;margin-bottom:20px}
+    .surprise audio{width:100%;margin:0 0 18px}
+    .done,.save{border:0;border-radius:12px;background:#e9514e;color:white;padding:12px 24px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #ad3937}
+    .save:disabled{opacity:.6;cursor:wait}
+    .editor h2{padding-right:25px;margin-bottom:8px}.editor-intro{color:#567367;font-size:14px;line-height:1.5;margin:0 0 16px}
+    .editor h3{font-family:"Fredoka",sans-serif;font-size:21px;margin:22px 0 12px}
+    .editor-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px;border-bottom:1px solid #d7dfd4;padding-bottom:12px}
+    .tab-btn{border:1px solid #b9c9bd;background:white;color:#183e35;border-radius:100px;padding:8px 15px;font-size:13px;font-weight:800;cursor:pointer}
+    .tab-btn.active{background:#103b32;color:#fff9e9;border-color:#103b32}
+    .field{display:flex;flex-direction:column;gap:6px;margin:0 0 13px}.field label{font-size:13px;font-weight:800}
+    .field-check{display:flex;align-items:center;gap:9px;margin:6px 0 14px;padding:11px 13px;border:1px solid #b9c9bd;border-radius:11px;background:white;font-size:14px;font-weight:700;cursor:pointer}
+    .field-check input{width:17px;height:17px;accent-color:#e9514e}
+    .field input,.field textarea,.field select{width:100%;border:1px solid #b9c9bd;border-radius:11px;background:white;color:#183e35;padding:11px 12px;font-size:15px}
+    .field textarea{min-height:95px;resize:vertical}.hint{font-size:12px;color:#637b70;line-height:1.4;margin:-5px 0 14px}
+    .editor-divider{border:0;border-top:1px solid #d7dfd4;margin:26px 0}
+    .editor-message{min-height:22px;margin:12px 0 0;font-size:13px;font-weight:700;color:#2d7550}
+    .image-preview{width:100%;height:120px;object-fit:cover;border-radius:12px;margin-bottom:14px}.door-photo{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}.door.has-photo:after{background:#092c2740}.door.has-photo .door-number,.door.has-photo .door-label,.door.has-photo .door-icon{position:relative;z-index:1;text-shadow:0 2px 8px #092c27,0 1px 3px #092c27}.door.has-photo .door-label,.door.has-photo .door-icon{position:absolute}.door.has-photo.gold{color:white}.media-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.media-controls .field{margin-bottom:8px}.editor audio{width:100%;margin:5px 0 12px}@media(max-width:570px){.media-controls{grid-template-columns:1fr}}
+    .upload-note{font-size:12px;color:#637b70;line-height:1.5;margin:4px 0 15px}.upload-preview{width:100%;height:120px;object-fit:cover;border-radius:12px;margin:8px 0}.cover-photo{display:block;width:min(100%,420px);height:130px;object-fit:cover;border-radius:16px;margin:20px auto 0}.preview-pill{display:flex;align-items:center;gap:8px;color:#ffeaa9;font-size:12px;font-weight:700}.preview-pill input{accent-color:var(--gold)}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(4,1fr)}.hero-deco{font-size:30px}.deco-left{left:2%}.deco-right{right:2%}}
+    @media(max-width:570px){.topbar{padding:19px 17px;align-items:flex-start}.top-pill{display:none}.brand{font-size:16px}.hero{padding:36px 17px 22px}.hero-deco{display:none}.status{margin:12px 18px 27px;padding:15px;font-size:13px}.calendar-section{padding:0 17px 60px}.section-head{display:block}.legend{margin-top:13px}.grid{grid-template-columns:repeat(3,1fr);gap:10px}.door{min-height:118px;border-radius:13px;padding:12px}.door:before{inset:6px;border-radius:9px}.door-number{font-size:46px}.door-label{left:12px;bottom:12px;font-size:9px}.door-icon{right:12px;bottom:11px;font-size:22px}.door.opened .door-label{left:9px;bottom:9px;font-size:8px}.surprise,.editor{padding:34px 24px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+  </style>
+  <script src="/_sdk/e746cd90acb29547.data_sdk.js" type="text/javascript" integrity="sha512-3qg4XrnZ+DHHDqlfl9H5WIpC33Y0S2tniEmR2WjUlfD0LjLsPUhmnfEw6Ya65LbFfP2jz4d/te/E5XB/7dAWew=="></script>
+  <script src="/_sdk/22f0b72085544fab.editing_sdk.js" type="text/javascript" integrity="sha512-pUX7cJjiFntyXV3IyztB+4gEAnaxU4qXeY2gClJaIhIeeJOGZHJhYBHWU51NLl0m5GWA4LYHHI8Lm/KUAXRBXQ=="></script>
+  <script src="/_sdk/e8f93c804a341bad.resizing_sdk.js" type="text/javascript" integrity="sha512-g/xKTUbAaVLtdMzbLIoUstZrMof/r2+FL8elVlZQ8Raj9JmWU9GXtP/mHxKhDOLf8vP+YGsP8W2eVtmJ9LK9sg=="></script>
+ </head>
+ <body>
+  <div class="page">
+   <header class="topbar canva-header">
+    <div class="brand">
+     <span class="brand-mark"><i data-lucide="gift"></i></span> <span id="ui-brand">para Angie ♡</span>
+    </div>
+    <div class="top-actions">
+     <label class="preview-pill canva-tag" for="preview-mode"><input id="preview-mode" type="checkbox"> Vista previa libre</label> <button id="open-editor" class="small-button canva-button" type="button"><i data-lucide="settings-2"></i> Configurar calendario</button>
+     <div id="ui-top-pill" class="top-pill canva-tag">Edición navideña ✦</div>
+    </div>
+   </header>
+   <main>
+    <section class="hero canva-section" aria-labelledby="main-title">
+     <span class="hero-deco deco-left" aria-hidden="true">🍬</span><span class="hero-deco deco-right" aria-hidden="true">🎄</span>
+     <div id="ui-eyebrow" class="eyebrow canva-tag">✦ Un poquito de magia cada día ✦</div>
+     <h1 id="main-title">24 días, <span>24 sorpresas</span></h1>
+     <p id="ui-subtitle" class="subtitle canva-text">Cada día tiene algo preparado para vos</p>
+     <span id="ui-recipient" class="recipient">Con mucho cariño, para Angie 🎁</span> <img id="cover-photo" class="cover-photo canva-image" src="https://images.pexels.com/photos/6117267/pexels-photo-6117267.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=260&amp;fit=crop" alt="Luces navideñas de la portada" hidden>
+     <div id="music-bar" class="music-bar canva-panel" hidden>
+      <button id="music-toggle" class="canva-button" type="button">▶ Escuchar música</button> <span id="ui-music-label">Música para acompañar la magia ✨</span>
+     </div>
+     <audio id="cover-audio" preload="none" loop></audio>
+    </section>
+    <div id="status" class="status canva-banner" role="status" aria-live="polite">
+     <i data-lucide="sparkles"></i><span id="status-text">Preparando la magia navideña…</span>
+    </div>
+    <section class="calendar-section canva-section" aria-labelledby="calendar-title">
+     <div class="section-head">
+      <div>
+       <h2 id="calendar-title">Tu calendario de Adviento ✨</h2>
+       <p id="ui-calendar-sub">Elegí la puerta de hoy y descubrí lo que hay adentro.</p>
+      </div>
+      <div class="legend" aria-label="Estados de las puertas">
+       <span><b class="dot today"></b> Hoy</span><span><b class="dot open"></b> Abierta</span><span><b class="dot"></b> En espera</span>
+      </div>
+     </div>
+     <div id="calendar-grid" class="grid canva-container"></div>
+    </section>
+   </main>
+   <footer id="ui-footer" class="footer canva-footer">
+    Hecho con <strong>amor, magia y un poquito de brillantina</strong> ✦ ❄️ ✦
+   </footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="overlay" class="overlay" aria-hidden="true">
+   <div class="surprise canva-card" role="dialog" aria-modal="true" aria-labelledby="surprise-title">
+    <button id="close-surprise" class="close canva-button" type="button" aria-label="Cerrar sorpresa"><i data-lucide="x"></i></button> <span id="surprise-emoji" class="surprise-emoji" aria-hidden="true"></span>
+    <div id="surprise-kicker" class="surprise-kicker"></div>
+    <h2 id="surprise-title"></h2>
+    <img id="surprise-photo" class="canva-image" src="https://images.pexels.com/photos/6117267/pexels-photo-6117267.jpeg" alt="Luces cálidas de un árbol de Navidad" hidden>
+    <p id="surprise-body"></p>
+    <div id="surprise-note" class="note canva-banner" hidden></div>
+    <audio id="surprise-audio" controls preload="none" hidden></audio> <button id="done-surprise" class="done canva-button" type="button">Guardar esta sonrisa ♡</button>
+   </div>
+  </div>
+  <div id="editor-overlay" class="overlay" aria-hidden="true">
+   <div class="editor canva-panel" role="dialog" aria-modal="true" aria-labelledby="editor-title">
+    <button id="close-editor" class="close canva-button" type="button" aria-label="Cerrar configuración"><i data-lucide="x"></i></button>
+    <h2 id="editor-title">Configurá todo el calendario ✨</h2>
+    <p class="editor-intro">Editá cada casilla (incluso podés ocultar las que no quieras mostrar), personalizá los mensajes de aviso cuando todavía no es hora de abrir una puerta, los textos de la portada y la música.</p>
+
+    <div class="editor-tabs" role="tablist" aria-label="Secciones de configuración">
+     <button type="button" class="tab-btn active" data-tab="doors">1. Casillas (1 a 24)</button>
+     <button type="button" class="tab-btn" data-tab="messages">2. Mensajes de aviso</button>
+     <button type="button" class="tab-btn" data-tab="texts">3. Textos y música</button>
+    </div>
+
+    <div id="tab-doors" class="tab-panel">
+     <form id="door-form">
+      <div class="field">
+       <label for="edit-day">Casilla</label><select id="edit-day" class="canva-dropdown"></select>
+      </div>
+      <label class="field-check" for="edit-hidden">
+       <input id="edit-hidden" type="checkbox"> Ocultar / sacar esta casilla del calendario
+      </label>
+      <div class="field">
+       <label for="edit-emoji">Emoji</label><input id="edit-emoji" class="canva-input" maxlength="12" required>
+      </div>
+      <div class="field">
+       <label for="edit-title">Título</label><input id="edit-title" class="canva-input" maxlength="120" required>
+      </div>
+      <div class="field">
+       <label for="edit-body">Mensaje</label><textarea id="edit-body" class="canva-input" maxlength="4000" required></textarea>
+      </div>
+      <div class="field">
+       <label for="edit-note">Nota o desafío adicional (opcional)</label><textarea id="edit-note" class="canva-input" maxlength="1500"></textarea>
+      </div>
+      <div class="field">
+       <label for="edit-image">Imagen</label><select id="edit-image" class="canva-dropdown"> <option value="0">Sin imagen</option><option value="1">Luces navideñas</option><option value="2">Árbol y regalos</option><option value="3">Galletitas navideñas</option><option value="4">Decoración de invierno</option> </select>
+      </div>
+      <div class="field">
+       <label for="upload-door-image">Subir imagen para esta casilla (solo local)</label><input id="upload-door-image" class="canva-input" type="file" accept="image/*">
+      </div>
+      <div class="field">
+       <label for="edit-image-url">URL HTTPS de tu imagen (para compartirla)</label><input id="edit-image-url" class="canva-input" type="url" placeholder="https://raw.githubusercontent.com/...">
+      </div>
+      <div class="media-controls">
+       <div class="field">
+        <label for="edit-image-fit">Adaptar imagen</label><select id="edit-image-fit" class="canva-dropdown"><option value="cover">Cubrir sin deformar (recorta)</option><option value="contain">Contener completa (sin recortar)</option></select>
+       </div>
+       <div class="field">
+        <label for="edit-image-position">Posición</label><select id="edit-image-position" class="canva-dropdown"><option value="center">Centrada</option><option value="top">Arriba</option><option value="bottom">Abajo</option><option value="left">Izquierda</option><option value="right">Derecha</option></select>
+       </div>
+      </div>
+      <div class="field">
+       <label for="edit-image-size">Tamaño de imagen: <output id="image-size-value">100%</output></label><input id="edit-image-size" class="canva-input" type="range" min="50" max="150" step="5" value="100">
+      </div>
+      <img id="image-preview" class="image-preview canva-image" src="https://images.pexels.com/photos/6117267/pexels-photo-6117267.jpeg" alt="Vista previa de la imagen elegida" hidden>
+      <div class="field">
+       <label for="edit-audio">Audio de esta casilla (URL HTTPS directa, opcional)</label><input id="edit-audio" class="canva-input" type="url" placeholder="https://raw.githubusercontent.com/...">
+      </div>
+      <div class="field">
+       <label for="upload-door-audio">Subir audio de esta casilla (solo local)</label><input id="upload-door-audio" class="canva-input" type="file" accept="audio/*">
+      </div>
+      <audio id="door-audio-preview" class="canva-media" controls preload="none" hidden></audio>
+      <button id="save-door" class="save canva-button" type="submit">Guardar esta casilla</button>
+      <p id="door-message" class="editor-message" role="status" aria-live="polite"></p>
+     </form>
+    </div>
+
+    <div id="tab-messages" class="tab-panel" hidden>
+     <form id="messages-form">
+      <h3>Mensajes cuando tocás una puerta cerrada 💬</h3>
+      <p class="hint">Estos mensajes aparecen abajo en pantalla cuando se toca una casilla que todavía no corresponde abrir.</p>
+      <div class="field">
+       <label for="msg-future-1">Puerta futura (mensaje 1)</label>
+       <input id="msg-future-1" class="canva-input" maxlength="240" required>
+      </div>
+      <div class="field">
+       <label for="msg-future-2">Puerta futura (mensaje 2)</label>
+       <input id="msg-future-2" class="canva-input" maxlength="240" required>
+      </div>
+      <div class="field">
+       <label for="msg-future-3">Puerta futura (mensaje 3)</label>
+       <input id="msg-future-3" class="canva-input" maxlength="240" required>
+      </div>
+      <div class="field">
+       <label for="msg-past">Puerta de días anteriores que no se abrió</label>
+       <input id="msg-past" class="canva-input" maxlength="240" required>
+      </div>
+      <div class="field">
+       <label for="msg-not-dec">Cuando todavía no es diciembre</label>
+       <input id="msg-not-dec" class="canva-input" maxlength="240" required>
+      </div>
+      <div class="field">
+       <label for="msg-loading">Mientras carga el calendario</label>
+       <input id="msg-loading" class="canva-input" maxlength="240" required>
+      </div>
+      <button id="save-messages" class="save canva-button" type="submit">Guardar mensajes de aviso</button>
+      <p id="messages-status" class="editor-message" role="status" aria-live="polite"></p>
+     </form>
+    </div>
+
+    <div id="tab-texts" class="tab-panel" hidden>
+     <form id="texts-form">
+      <h3>Textos principales de la web ✏️</h3>
+      <div class="field">
+       <label for="txt-brand">Marca arriba a la izquierda</label>
+       <input id="txt-brand" class="canva-input" maxlength="60" required>
+      </div>
+      <div class="field">
+       <label for="txt-pill">Etiqueta derecha</label>
+       <input id="txt-pill" class="canva-input" maxlength="60" required>
+      </div>
+      <div class="field">
+       <label for="txt-eyebrow">Texto sobre el título</label>
+       <input id="txt-eyebrow" class="canva-input" maxlength="80" required>
+      </div>
+      <div class="field">
+       <label for="txt-title-main">Título principal (primera parte)</label>
+       <input id="txt-title-main" class="canva-input" maxlength="80" required>
+      </div>
+      <div class="field">
+       <label for="txt-title-highlight">Título principal (parte resaltada en dorado)</label>
+       <input id="txt-title-highlight" class="canva-input" maxlength="80" required>
+      </div>
+      <div class="field">
+       <label for="txt-subtitle">Subtítulo</label>
+       <input id="txt-subtitle" class="canva-input" maxlength="160" required>
+      </div>
+      <div class="field">
+       <label for="txt-recipient">Dedicatoria</label>
+       <input id="txt-recipient" class="canva-input" maxlength="120" required>
+      </div>
+      <div class="field">
+       <label for="txt-cal-title">Título sobre la grilla</label>
+       <input id="txt-cal-title" class="canva-input" maxlength="100" required>
+      </div>
+      <div class="field">
+       <label for="txt-cal-sub">Descripción sobre la grilla</label>
+       <input id="txt-cal-sub" class="canva-input" maxlength="160" required>
+      </div>
+      <div class="field">
+       <label for="txt-done-btn">Texto del botón dentro de cada sorpresa</label>
+       <input id="txt-done-btn" class="canva-input" maxlength="60" required>
+      </div>
+      <div class="field">
+       <label for="txt-footer">Texto del pie de página</label>
+       <input id="txt-footer" class="canva-input" maxlength="160" required>
+      </div>
+      <button id="save-texts" class="save canva-button" type="submit">Guardar textos</button>
+      <p id="texts-status" class="editor-message" role="status" aria-live="polite"></p>
+     </form>
+
+     <hr class="editor-divider canva-divider">
+
+     <form id="music-form">
+      <h3>Música de la primera pantalla 🎵</h3>
+      <div class="field">
+       <label for="edit-music">URL HTTPS directa de la música</label><input id="edit-music" class="canva-input" type="url" placeholder="https://raw.githubusercontent.com/...">
+      </div>
+      <div class="field">
+       <label for="upload-cover-audio">Subir música de la pantalla inicial (solo local)</label><input id="upload-cover-audio" class="canva-input" type="file" accept="audio/*">
+      </div>
+      <div class="field">
+       <label for="upload-cover-image">Subir imagen de la pantalla inicial (solo local)</label><input id="upload-cover-image" class="canva-input" type="file" accept="image/*">
+      </div>
+      <audio id="cover-audio-preview" class="canva-media" controls preload="none" hidden></audio>
+      <p class="hint">Para que se escuche en la versión publicada, pegá arriba una URL HTTPS pública y directa al MP3.</p>
+      <button id="save-music" class="save canva-button" type="submit">Guardar música</button>
+      <p id="music-message" class="editor-message" role="status" aria-live="polite"></p>
+     </form>
+    </div>
+   </div>
+  </div>
+  <script>
+const surprises=[
+  {emoji:"💌",title:"Una nota para empezar",body:"Angie, llegó diciembre y quería llenarlo de pequeñas razones para sonreír. Esta es la primera: ¡sos una persona increíble!",note:"Desafío: regalate hoy cinco minutos solo para vos."},
+  {emoji:"🧩",title:"Acertijo navideño",body:"Tengo agujas y no sé coser. En diciembre me ves brillar. ¿Qué soy?",note:"Respuesta: ¡el árbol de Navidad! 🎄"},
+  {emoji:"🎶",title:"La canción del día",body:"Poné tu canción navideña favorita, subí el volumen y bailá aunque sea un estribillo.",note:"Idea: armá tu propia playlist de diciembre."},
+  {emoji:"⭐",title:"Un deseo pequeñito",body:"Hoy te deseo una sorpresa linda, una charla que abrace y algo rico para merendar."},
+  {emoji:"🍪",title:"Misión deliciosa",body:"Tu desafío de hoy: prepará o conseguí algo dulce y disfrutalo sin apuro.",note:"Puntos extra si lo compartís con alguien."},
+  {emoji:"❄️",title:"Pregunta del día",body:"Si pudieras pasar una Navidad en cualquier lugar del mundo, ¿dónde sería y con quién irías?"},
+  {emoji:"🎁",title:"Vale por un abrazo",body:"Este vale se puede canjear por un abrazo bien fuerte cuando quieras. No tiene fecha de vencimiento."},
+  {emoji:"📸",title:"Postal luminosa",body:"Que esta postal te recuerde que incluso las noches más frías pueden estar llenas de luz.",image_choice:1},
+  {emoji:"🦌",title:"Reto de alegría",body:"Mandale a alguien un mensaje inesperado para decirle algo lindo. ¡La buena onda es contagiosa!"},
+  {emoji:"💛",title:"Algo que admiro de vos",body:"Tu forma de hacer que los momentos simples se sientan especiales. Eso es un superpoder, Angie."},
+  {emoji:"🍬",title:"Mini acertijo",body:"Mientras más me sacás, más grande me hago. ¿Qué soy?",note:"Respuesta: ¡un agujero!"},
+  {emoji:"☕",title:"Pausa calentita",body:"Hoy toca una bebida rica y una pausa de verdad. Respirás hondo, bajás los hombros y seguís a tu ritmo."},
+  {emoji:"🌟",title:"Un recuerdo para guardar",body:"Pensá en un momento de este año que te hizo reír mucho. Guardalo como un tesorito."},
+  {emoji:"🎵",title:"Banda sonora",body:"Elegí una canción que te haga pensar en alguien querido y compartísela. A veces una canción dice todo."},
+  {emoji:"🧦",title:"Desafío cómodo",body:"Ponete tus medias más cómodas y hacé algo que te haga feliz sin ninguna obligación."},
+  {emoji:"💬",title:"Tres palabras",body:"Si tuvieras que describir este diciembre con solo tres palabras, ¿cuáles elegirías?"},
+  {emoji:"🎨",title:"Un poquito de creatividad",body:"Dibujá una estrella, escribí una frase o sacá una foto de algo bonito. ¡No hace falta que salga perfecto!"},
+  {emoji:"🧸",title:"Recordatorio importante",body:"No tenés que tener todo resuelto para merecer días hermosos. Vas muy bien, Angie."},
+  {emoji:"✨",title:"Pedí un deseo",body:"Cerrá los ojos, pensá en algo que te ilusione y pedí un deseo. Después, animate a dar un pasito hacia él."},
+  {emoji:"🍿",title:"Plan de película",body:"Hoy tenés permiso oficial para mirar una película que te encante con algo rico para picar."},
+  {emoji:"💚",title:"Gracias por ser vos",body:"Por tus ideas, tus risas y tu manera única de estar en el mundo. Gracias por ser vos."},
+  {emoji:"🔔",title:"Casi, casi…",body:"Ya falta poquito. Tu misión: encontrar tres cosas buenas de hoy, por chiquitas que sean."},
+  {emoji:"🎄",title:"La previa más linda",body:"Ojalá hoy esté lleno de encuentros, luces y momentos que quieras recordar. ¡Mañana hay una sorpresa especial!"},
+  {emoji:"🎉",title:"¡Feliz Navidad, Angie!",body:"Llegaste a la última puerta. La sorpresa más linda de este calendario no estaba escondida: era compartir estos 24 días con vos.\n\nGracias por hacer el mundo un lugar más alegre. ¡Te quiero muchísimo! ❤️",note:"Tu regalo final: un deseo enorme de felicidad para todo lo que viene. ✨",image_choice:2}
+];
+const defaultSettings={
+  msg_future_1:"¡Shhh! Los duendes aún están envolviendo ese regalo. 🎁",
+  msg_future_2:"¡Paciencia, Angie! Esa puerta todavía está soñando. ✨",
+  msg_future_3:"¡No espíes! La magia llega a su debido tiempo. 🦌",
+  msg_past:"Esa puerta descansó sin abrirse. ¡Probá con la de hoy! ❄️",
+  msg_not_dec:"¡Los duendes todavía están preparando diciembre! 🎄",
+  msg_loading:"Un segundito, estamos preparando las sorpresas…",
+  txt_brand:"para Angie ♡",
+  txt_pill:"Edición navideña ✦",
+  txt_eyebrow:"✦ Un poquito de magia cada día ✦",
+  txt_title_main:"24 días,",
+  txt_title_highlight:"24 sorpresas",
+  txt_subtitle:"Cada día tiene algo preparado para vos",
+  txt_recipient:"Con mucho cariño, para Angie 🎁",
+  txt_cal_title:"Tu calendario de Adviento ✨",
+  txt_cal_sub:"Elegí la puerta de hoy y descubrí lo que hay adentro.",
+  txt_done_btn:"Guardar esta sonrisa ♡",
+  txt_footer:"Hecho con amor, magia y un poquito de brillantina ✦ ❄️ ✦"
+};
+const images={
+  1:{src:"https://images.pexels.com/photos/6117267/pexels-photo-6117267.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop",alt:"Luces cálidas de un árbol de Navidad"},
+  2:{src:"https://images.pexels.com/photos/10577823/pexels-photo-10577823.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop",alt:"Árbol de Navidad decorado con regalos"},
+  3:{src:"https://images.pexels.com/photos/3309805/pexels-photo-3309805.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop",alt:"Galletitas de Navidad"},
+  4:{src:"https://images.pexels.com/photos/1303090/pexels-photo-1303090.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop",alt:"Decoración festiva de invierno"}
+};
+const icons=["🎁","⭐","🍬","❄️","🎄","🦌","🔔","🧦","✨","🎀","🍪","☃️"];
+const colors=["red","green","blue","gold","green","red","gold","blue"];
+const $=id=>document.getElementById(id);
+const grid=$("calendar-grid"),status=$("status"),statusText=$("status-text");
+let backendRecords=[],ready=false,failed=false,lastDateKey="",lastFocus=null,toastTimer,loadTimer,editorDay=1;
+const sessionMedia={doors:new Map(),cover:{}};
+const mediaDb=new Promise((resolve,reject)=>{const request=indexedDB.open("angie-advent-media",1);request.onupgradeneeded=()=>request.result.createObjectStore("files");request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error)});
+async function mediaTransaction(mode,work){const db=await mediaDb;return new Promise((resolve,reject)=>{const tx=db.transaction("files",mode),store=tx.objectStore("files");let result;try{result=work(store)}catch(error){reject(error);return}tx.oncomplete=()=>resolve(result?.result);tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)})}
+function mediaKey(day,kind){return `${day}:${kind}`}
+async function restoreMedia(){
+  try{
+    const db=await mediaDb;
+    const entries=await Promise.all([0,...Array.from({length:24},(_,i)=>i+1)].flatMap(day=>["image","audio"].map(kind=>new Promise((resolve,reject)=>{
+      const request=db.transaction("files","readonly").objectStore("files").get(mediaKey(day,kind));
+      request.onsuccess=()=>resolve({day,kind,file:request.result});
+      request.onerror=()=>reject(request.error);
+    }))));
+    for(const {day,kind,file} of entries){
+      if(!file)continue;
+      const target=day===0?sessionMedia.cover:(sessionMedia.doors.get(day)||{});
+      if(day!==0)sessionMedia.doors.set(day,target);
+      if(target[kind])URL.revokeObjectURL(target[kind]);
+      target[kind]=URL.createObjectURL(file);
+    }
+    if(sessionMedia.cover.image){$("cover-photo").src=sessionMedia.cover.image;$("cover-photo").hidden=false}
+    render();renderMusic();updatePreview();updateAudioPreview();
+    if(sessionMedia.cover.audio){$("cover-audio-preview").src=sessionMedia.cover.audio;$("cover-audio-preview").hidden=false}
+  }catch(e){
+    say("No se pudieron recuperar los archivos de este navegador.");
+  }
+}
+async function saveUploads(day){
+  const target=day===0?sessionMedia.cover:sessionMedia.doors.get(day);
+  if(!target)return;
+  const inputs=day===0?{image:$("upload-cover-image"),audio:$("upload-cover-audio")}:{image:$("upload-door-image"),audio:$("upload-door-audio")};
+  const files=Object.entries(inputs).filter(([,input])=>input.files?.[0]);
+  if(!files.length)return;
+  await mediaTransaction("readwrite",store=>{for(const [kind,input] of files)store.put(input.files[0],mediaKey(day,kind))});
+  for(const [,input] of files)input.value="";
+}
+function pickedFile(input,kind,target){
+  const file=input.files?.[0];
+  if(!file)return;
+  const expected=kind==="image"?"image/":"audio/";
+  if(!file.type.startsWith(expected)){say("Elegí un archivo de imagen o audio válido.");input.value="";return}
+  const old=target[kind];
+  target[kind]=URL.createObjectURL(file);
+  if(old)URL.revokeObjectURL(old);
+  if(kind==="image"){
+    if(target===sessionMedia.cover){$("cover-photo").src=target.image;$("cover-photo").hidden=false}
+    else{updatePreview();render()}
+  }else if(target===sessionMedia.cover){
+    renderMusic();
+    const preview=$("cover-audio-preview");
+    preview.src=target.audio;
+    preview.hidden=false;
+  }else updateAudioPreview();
+  say("Archivo listo. Tocá Guardar para conservarlo ✨");
+}
+$("preview-mode").addEventListener("change",()=>render());
+
+function argentinaNow(){
+  const parts=new Intl.DateTimeFormat("en-US",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(new Date());
+  const get=k=>Number(parts.find(p=>p.type===k).value);
+  return {year:get("year"),month:get("month"),day:get("day")};
+}
+function context(){const d=argentinaNow();return {...d,calendarYear:d.month===12?d.year:d.year-1}}
+function opened(day,year){return backendRecords.some(r=>Number(r.day)===day&&Number(r.year)===year&&(!r.record_type||r.record_type==="opening"))}
+function configuration(type,day=0){return backendRecords.find(r=>r.record_type===type&&Number(r.day)===day)}
+function getSettings(){
+  const raw=configuration("settings",0);
+  if(!raw?.body)return {...defaultSettings};
+  try{return {...defaultSettings,...JSON.parse(raw.body)}}catch{return {...defaultSettings}}
+}
+function content(day){return {hidden_door:false,...surprises[day-1],...(configuration("door",day)||{})}}
+function isDoorHidden(s){return s.hidden_door===true||s.hidden_door==="true"||s.hidden_door===1||s.hidden_door==="1"}
+function say(message){const t=$("toast");t.textContent=message;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),3900)}
+function setStatus(message,isError=false,retry=false){
+  status.classList.toggle("error",isError);statusText.textContent=message;
+  status.querySelectorAll("button").forEach(b=>b.remove());
+  if(retry){const b=document.createElement("button");b.type="button";b.textContent="Reintentar";b.className="canva-button";b.addEventListener("click",initialize);status.appendChild(b)}
+}
+function applyTexts(){
+  const st=getSettings();
+  $("ui-brand").textContent=st.txt_brand;
+  $("ui-top-pill").textContent=st.txt_pill;
+  $("ui-eyebrow").textContent=st.txt_eyebrow;
+  const h1=$("main-title");
+  h1.textContent="";
+  h1.append(document.createTextNode(st.txt_title_main+" "));
+  const span=document.createElement("span");
+  span.textContent=st.txt_title_highlight;
+  h1.appendChild(span);
+  $("ui-subtitle").textContent=st.txt_subtitle;
+  $("ui-recipient").textContent=st.txt_recipient;
+  $("calendar-title").textContent=st.txt_cal_title;
+  $("ui-calendar-sub").textContent=st.txt_cal_sub;
+  $("done-surprise").textContent=st.txt_done_btn;
+  $("ui-footer").textContent=st.txt_footer;
+}
+function syncDayOptions(){
+  const c=context();
+  const select=$("edit-day");
+  const current=Number(select.value)||editorDay;
+  select.replaceChildren();
+  for(let day=1;day<=24;day++){
+    const option=document.createElement("option");
+    option.value=String(day);
+    const cfg=configuration("door",day);
+    const hasCustom=Boolean(cfg);
+    const isHidden=isDoorHidden(cfg||{});
+    const isOpen=opened(day,c.calendarYear);
+    const marks=[isHidden?"oculta":"",hasCustom&&!isHidden?"★":"",isOpen?"✓":""].filter(Boolean).join(" · ");
+    option.textContent=`Día ${day}${marks?` (${marks})`:""}`;
+    select.appendChild(option);
+  }
+  select.value=String(current);
+}
+function render(){
+  applyTexts();
+  const c=context(),inDecember=c.month===12,preview=$("preview-mode").checked;
+  if(ready){
+    if(preview)setStatus("Vista previa libre: abrí y volvé a abrir cualquiera de las casillas activas. Las aperturas de prueba no se guardan. ✨");
+    else if(inDecember)setStatus(opened(c.day,c.year)?"¡La sorpresa de hoy ya está abierta! Podés volver a verla cuando quieras. 🎉":`Hoy es ${c.day} de diciembre en Argentina. ¡La puerta ${c.day} te espera! 🎁`);
+    else setStatus("Las puertas nuevas se abren en diciembre, según la hora de Argentina. Mientras tanto, podés visitar las sorpresas que ya abriste. ✨");
+  }
+  grid.replaceChildren();
+  for(let day=1;day<=24;day++){
+    const s=content(day);
+    if(isDoorHidden(s))continue;
+    const isOpened=opened(day,c.calendarYear),isToday=inDecember&&day===c.day,b=document.createElement("button");
+    b.type="button";b.dataset.day=String(day);
+    b.className=`door canva-button ${day===24?"final":colors[(day-1)%colors.length]} ${preview?"available":isOpened?"opened":isToday?"available":"locked"}`;
+    b.setAttribute("aria-label",`Día ${day}: ${preview?"abrir sorpresa de prueba":isOpened?"sorpresa abierta, consultar":isToday?"sorpresa de hoy":"puerta bloqueada"}`);
+
+    const numEl=document.createElement("span");
+    numEl.className="door-number";
+    numEl.textContent=String(day);
+
+    const labelEl=document.createElement("span");
+    labelEl.className="door-label";
+    labelEl.textContent=preview?"¡Probame!":isOpened?"✓ Abierta":isToday?"¡Abrime!":"En espera";
+
+    const iconEl=document.createElement("span");
+    iconEl.className="door-icon";
+    iconEl.setAttribute("aria-hidden","true");
+    iconEl.textContent=isOpened?"💛":icons[(day-1)%icons.length];
+
+    b.append(numEl,labelEl,iconEl);
+
+    const local=sessionMedia.doors.get(day)||{},src=local.image||safeMedia(s.image_url)||images[Number(s.image_choice)]?.src;
+    if(src){
+      const img=document.createElement("img");
+      img.id=`door-photo-${day}`;
+      img.className="door-photo canva-image";
+      img.src=src;
+      img.alt=`Imagen de la casilla ${day}`;
+      applyImageStyle(img,s);
+      b.prepend(img);
+      b.classList.add("has-photo");
+    }
+    b.addEventListener("click",()=>handleDoor(day,b));
+    grid.appendChild(b);
+  }
+  syncDayOptions();
+}
+async function handleDoor(day,button){
+  const st=getSettings();
+  if(!ready&&!$("preview-mode").checked){say(failed?"La magia no pudo cargar. Tocá «Reintentar» para probar de nuevo.":st.msg_loading);return}
+  const c=context();
+  if($("preview-mode").checked){showSurprise(day,button);return}
+  if(opened(day,c.calendarYear)){showSurprise(day,button);return}
+  if(c.month!==12){say(st.msg_not_dec);return}
+  if(day>c.day){say([st.msg_future_1,st.msg_future_2,st.msg_future_3][day%3]);return}
+  if(day<c.day){say(st.msg_past);return}
+  if(backendRecords.length>=999){say("Se alcanzó el límite de sorpresas guardadas.");return}
+  button.disabled=true;button.querySelector(".door-label").textContent="Abriendo…";
+  try{
+    const check=context();
+    if(check.month!==12||check.day!==day||check.year!==c.year){say("¡Cambió el día en Argentina! Mirá qué puerta te toca ahora. ✨");render();return}
+    const result=await window.dataSdk.create({year:c.year,day,opened_at:new Date().toISOString(),record_type:"opening",title:"",body:"",note:"",emoji:"",audio_url:"",image_choice:0});
+    if(!result.isOk){say("No pudimos confirmar que se guardó. Actualizá la página antes de volver a intentar.");render();return}
+    backendRecords=[...backendRecords,{year:c.year,day,record_type:"opening"}];
+    render();showSurprise(day,grid.querySelector(`[data-day="${day}"]`));
+  }catch(e){say("No pudimos confirmar que se guardó. Actualizá la página antes de volver a intentar.");render()}
+  finally{button.disabled=false}
+}
+function safeAudio(value){try{const u=new URL(value);return u.protocol==="https:"?u.href:""}catch{return ""}}
+const safeMedia=safeAudio;
+function applyImageStyle(img,s){
+  const fit=s.image_fit==="contain"?"contain":"cover";
+  const position=["center","top","bottom","left","right"].includes(s.image_position)?s.image_position:"center";
+  const size=Math.max(50,Math.min(150,Number(s.image_size)||100));
+  img.style.objectFit=fit;
+  img.style.objectPosition=position;
+  img.style.backgroundColor="#103b32";
+
+  if(img.id==="image-preview"||img.id==="surprise-photo"){
+    img.style.position="relative";
+    img.style.left="auto";
+    img.style.top="auto";
+    img.style.width=`${Math.min(size,100)}%`;
+    img.style.height=img.id==="image-preview"?"120px":"195px";
+    img.style.marginLeft="auto";
+    img.style.marginRight="auto";
+    return;
+  }
+  img.style.width=`${size}%`;
+  img.style.height=`${size}%`;
+  img.style.left=`${(100-size)/2}%`;
+  img.style.top=`${(100-size)/2}%`;
+}
+function showSurprise(day,trigger){
+  const s=content(day);lastFocus=trigger;
+  $("surprise-emoji").textContent=s.emoji;
+  $("surprise-kicker").textContent=`Sorpresa ${day} de 24`;
+  $("surprise-title").textContent=s.title;
+  $("surprise-body").textContent=s.body;
+  const note=$("surprise-note");note.hidden=!s.note;note.textContent=s.note||"";
+  const photo=$("surprise-photo"),image=images[Number(s.image_choice)],local=sessionMedia.doors.get(day)||{};
+  const imageUrl=safeMedia(s.image_url)||image?.src;
+  photo.hidden=!(local.image||imageUrl);
+  if(local.image||imageUrl){
+    photo.src=local.image||imageUrl;
+    photo.alt=local.image||s.image_url?`Imagen personalizada para la casilla ${day}`:image.alt;
+    applyImageStyle(photo,s);
+  }
+  const audio=$("surprise-audio"),url=local.audio||safeAudio(s.audio_url||"");
+  audio.hidden=!url;if(url)audio.src=url;else audio.removeAttribute("src");
+  $("overlay").classList.add("show");$("overlay").setAttribute("aria-hidden","false");$("close-surprise").focus();
+}
+function closeSurprise(){
+  $("surprise-audio").pause();
+  $("overlay").classList.remove("show");
+  $("overlay").setAttribute("aria-hidden","true");
+  const targetDay=lastFocus?.dataset?.day;
+  if(targetDay)grid.querySelector(`[data-day="${targetDay}"]`)?.focus();
+  else lastFocus?.focus?.();
+}
+$("close-surprise").addEventListener("click",closeSurprise);
+$("done-surprise").addEventListener("click",closeSurprise);
+$("overlay").addEventListener("click",e=>{if(e.target===$("overlay"))closeSurprise()});
+
+function switchEditorTab(name){
+  document.querySelectorAll(".tab-btn").forEach(btn=>btn.classList.toggle("active",btn.dataset.tab===name));
+  document.querySelectorAll(".tab-panel").forEach(panel=>{panel.hidden=panel.id!==`tab-${name}`});
+}
+document.querySelectorAll(".tab-btn").forEach(btn=>btn.addEventListener("click",()=>switchEditorTab(btn.dataset.tab)));
+
+function loadSettingsForm(){
+  const st=getSettings();
+  $("msg-future-1").value=st.msg_future_1;
+  $("msg-future-2").value=st.msg_future_2;
+  $("msg-future-3").value=st.msg_future_3;
+  $("msg-past").value=st.msg_past;
+  $("msg-not-dec").value=st.msg_not_dec;
+  $("msg-loading").value=st.msg_loading;
+
+  $("txt-brand").value=st.txt_brand;
+  $("txt-pill").value=st.txt_pill;
+  $("txt-eyebrow").value=st.txt_eyebrow;
+  $("txt-title-main").value=st.txt_title_main;
+  $("txt-title-highlight").value=st.txt_title_highlight;
+  $("txt-subtitle").value=st.txt_subtitle;
+  $("txt-recipient").value=st.txt_recipient;
+  $("txt-cal-title").value=st.txt_cal_title;
+  $("txt-cal-sub").value=st.txt_cal_sub;
+  $("txt-done-btn").value=st.txt_done_btn;
+  $("txt-footer").value=st.txt_footer;
+}
+
+function showEditor(){
+  lastFocus=$("open-editor");
+  syncDayOptions();
+  loadDoor(editorDay);
+  loadSettingsForm();
+  $("edit-music").value=configuration("music")?.audio_url||"";
+  $("door-message").textContent="";
+  $("messages-status").textContent="";
+  $("texts-status").textContent="";
+  $("music-message").textContent="";
+  $("editor-overlay").classList.add("show");
+  $("editor-overlay").setAttribute("aria-hidden","false");
+  $("close-editor").focus();
+}
+function closeEditor(){
+  $("editor-overlay").classList.remove("show");$("editor-overlay").setAttribute("aria-hidden","true");$("open-editor").focus();
+}
+function loadDoor(day){
+  editorDay=Number(day);const s=content(editorDay);
+  $("edit-day").value=String(editorDay);
+  $("edit-hidden").checked=isDoorHidden(s);
+  $("edit-emoji").value=s.emoji||"";
+  $("edit-title").value=s.title||"";$("edit-body").value=s.body||"";
+  $("edit-note").value=s.note||"";$("edit-image").value=String(s.image_choice||0);
+  $("edit-image-url").value=s.image_url||"";$("edit-image-fit").value=s.image_fit||"cover";$("edit-image-position").value=s.image_position||"center";$("edit-image-size").value=s.image_size||100;
+  $("edit-audio").value=s.audio_url||"";$("upload-door-image").value="";$("upload-door-audio").value="";updatePreview();updateAudioPreview();$("door-message").textContent="";
+}
+function updatePreview(){
+  const img=$("image-preview"),choice=images[Number($("edit-image").value)];
+  const local=sessionMedia.doors.get(editorDay)?.image,url=safeMedia($("edit-image-url").value.trim());
+  img.hidden=!(local||url||choice);
+  if(local||url||choice){
+    img.src=local||url||choice.src;
+    img.alt=local||url?`Imagen personalizada para la casilla ${editorDay}`:`Vista previa: ${choice.alt}`;
+    applyImageStyle(img,{image_fit:$("edit-image-fit").value,image_position:$("edit-image-position").value,image_size:Number($("edit-image-size").value)});
+  }
+  $("image-size-value").textContent=$("edit-image-size").value+"%";
+}
+function updateAudioPreview(){const el=$("door-audio-preview"),url=sessionMedia.doors.get(editorDay)?.audio||safeAudio($("edit-audio").value.trim());el.hidden=!url;if(url&&el.src!==url)el.src=url;else if(!url){el.pause();el.removeAttribute("src")}}
+function renderMusic(){
+  const url=sessionMedia.cover.audio||safeAudio(configuration("music")?.audio_url||""),audio=$("cover-audio");
+  if(audio.src!==url){audio.pause();if(url)audio.src=url;else audio.removeAttribute("src");$("music-toggle").textContent="▶ Escuchar música"}
+  $("music-bar").hidden=!url;
+}
+$("open-editor").addEventListener("click",showEditor);
+$("close-editor").addEventListener("click",closeEditor);
+$("editor-overlay").addEventListener("click",e=>{if(e.target===$("editor-overlay"))closeEditor()});
+$("edit-day").addEventListener("change",e=>loadDoor(e.target.value));
+$("edit-image").addEventListener("change",updatePreview);
+["edit-image-url","edit-image-fit","edit-image-position","edit-image-size"].forEach(id=>$(id).addEventListener("input",updatePreview));
+$("edit-audio").addEventListener("change",updateAudioPreview);
+$("upload-door-image").addEventListener("change",e=>{const target=sessionMedia.doors.get(editorDay)||{};sessionMedia.doors.set(editorDay,target);pickedFile(e.target,"image",target)});
+$("upload-door-audio").addEventListener("change",e=>{const target=sessionMedia.doors.get(editorDay)||{};sessionMedia.doors.set(editorDay,target);pickedFile(e.target,"audio",target)});
+$("upload-cover-image").addEventListener("change",e=>pickedFile(e.target,"image",sessionMedia.cover));
+$("upload-cover-audio").addEventListener("change",e=>pickedFile(e.target,"audio",sessionMedia.cover));
+$("music-toggle").addEventListener("click",async()=>{
+  const audio=$("cover-audio");
+  if(!audio.paused){audio.pause();$("music-toggle").textContent="▶ Escuchar música";return}
+  try{await audio.play();$("music-toggle").textContent="Ⅱ Pausar música"}catch{say("No pudimos reproducir esa música. Revisá que el enlace abra un archivo de audio público.")}
+});
+$("cover-audio").addEventListener("error",()=>say("No se pudo cargar la música. Revisá el enlace configurado."));
+$("surprise-audio").addEventListener("error",()=>say("No se pudo cargar el audio de esta casilla."));
+
+function recordFields(type,day,values){
+  return {year:0,day,opened_at:"",record_type:type,title:"",body:"",note:"",emoji:"",audio_url:"",image_choice:0,image_url:"",image_fit:"cover",image_position:"center",image_size:100,hidden_door:false,...values};
+}
+async function saveConfiguration(type,day,values,button,message){
+  if(!ready){message.textContent="Esperá a que terminen de cargar los datos para guardar.";return false}
+  const previous=configuration(type,day);
+  if(!previous&&backendRecords.length>=999){message.textContent="Se alcanzó el límite de contenido guardado.";return false}
+  button.disabled=true;const label=button.textContent;button.textContent="Guardando…";message.textContent="";
+  try{
+    const record=previous?{...previous,...values}:recordFields(type,day,values);
+    const result=previous?await window.dataSdk.update(record):await window.dataSdk.create(record);
+    if(!result.isOk){message.textContent="No pudimos confirmar el guardado. Actualizá la página antes de volver a intentar.";return false}
+    if(previous)backendRecords=backendRecords.map(r=>r.__backendId===previous.__backendId?record:r);
+    else backendRecords=[...backendRecords,record];
+    if(type==="music")renderMusic();
+    return true;
+  }catch(e){message.textContent="No pudimos confirmar el guardado. Actualizá la página antes de volver a intentar.";return false}
+  finally{button.disabled=false;button.textContent=label}
+}
+$("door-form").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const url=$("edit-audio").value.trim(),imageUrl=$("edit-image-url").value.trim();
+  if(url&&!safeAudio(url)){$("door-message").textContent="El audio debe tener una URL HTTPS válida.";return}
+  if(imageUrl&&!safeMedia(imageUrl)){$("door-message").textContent="La imagen debe tener una URL HTTPS válida.";return}
+  const day=editorDay,button=e.submitter||$("save-door"),message=$("door-message");
+  const saved=await saveConfiguration("door",day,{
+    hidden_door:$("edit-hidden").checked,
+    emoji:$("edit-emoji").value.trim(),title:$("edit-title").value.trim(),
+    body:$("edit-body").value.trim(),note:$("edit-note").value.trim(),
+    image_choice:Number($("edit-image").value),audio_url:url,image_url:imageUrl,image_fit:$("edit-image-fit").value,image_position:$("edit-image-position").value,image_size:Number($("edit-image-size").value)
+  },button,message);
+  if(saved){button.disabled=true;message.textContent="Guardando archivos…";try{await saveUploads(day);message.textContent="¡Casilla guardada! ✨"}catch(error){message.textContent="El texto se guardó, pero los archivos no. Revisá el espacio de este navegador y volvé a intentar."}finally{button.disabled=false}}
+  render();
+});
+$("messages-form").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const current=getSettings();
+  const updated={
+    ...current,
+    msg_future_1:$("msg-future-1").value.trim(),
+    msg_future_2:$("msg-future-2").value.trim(),
+    msg_future_3:$("msg-future-3").value.trim(),
+    msg_past:$("msg-past").value.trim(),
+    msg_not_dec:$("msg-not-dec").value.trim(),
+    msg_loading:$("msg-loading").value.trim()
+  };
+  const button=e.submitter||$("save-messages"),message=$("messages-status");
+  if(await saveConfiguration("settings",0,{body:JSON.stringify(updated)},button,message)){
+    message.textContent="¡Mensajes de aviso guardados! ✨";
+    render();
+  }
+});
+$("texts-form").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const current=getSettings();
+  const updated={
+    ...current,
+    txt_brand:$("txt-brand").value.trim(),
+    txt_pill:$("txt-pill").value.trim(),
+    txt_eyebrow:$("txt-eyebrow").value.trim(),
+    txt_title_main:$("txt-title-main").value.trim(),
+    txt_title_highlight:$("txt-title-highlight").value.trim(),
+    txt_subtitle:$("txt-subtitle").value.trim(),
+    txt_recipient:$("txt-recipient").value.trim(),
+    txt_cal_title:$("txt-cal-title").value.trim(),
+    txt_cal_sub:$("txt-cal-sub").value.trim(),
+    txt_done_btn:$("txt-done-btn").value.trim(),
+    txt_footer:$("txt-footer").value.trim()
+  };
+  const button=e.submitter||$("save-texts"),message=$("texts-status");
+  if(await saveConfiguration("settings",0,{body:JSON.stringify(updated)},button,message)){
+    message.textContent="¡Textos de la portada guardados! ✨";
+    render();
+  }
+});
+$("music-form").addEventListener("submit",async e=>{
+  e.preventDefault();const url=$("edit-music").value.trim();
+  if(url&&!safeAudio(url)){$("music-message").textContent="La música debe tener una URL HTTPS válida.";return}
+  const button=e.submitter||$("save-music"),message=$("music-message");
+  if(await saveConfiguration("music",0,{audio_url:url},button,message)){button.disabled=true;message.textContent="Guardando archivos…";try{await saveUploads(0);message.textContent="¡Música e imagen guardadas! ✨"}catch(error){message.textContent="El enlace se guardó, pero los archivos no. Revisá el espacio de este navegador y volvé a intentar."}finally{button.disabled=false}}
+});
+document.addEventListener("keydown",e=>{
+  const modal=$("editor-overlay").classList.contains("show")?$("editor-overlay"):$("overlay").classList.contains("show")?$("overlay"):null;
+  if(!modal)return;
+  if(e.key==="Escape"){modal===$("editor-overlay")?closeEditor():closeSurprise();return}
+  if(e.key==="Tab"){
+    const controls=[...modal.querySelectorAll("button:not([disabled]),input:not([disabled]),textarea:not([disabled]),select:not([disabled]),audio[controls]:not([hidden])")].filter(el=>el.getClientRects().length);
+    if(!controls.length)return;
+    if(e.shiftKey&&document.activeElement===controls[0]){e.preventDefault();controls[controls.length-1].focus()}
+    else if(!e.shiftKey&&document.activeElement===controls[controls.length-1]){e.preventDefault();controls[0].focus()}
+  }
+});
+const handler={onDataChanged(data){
+  clearTimeout(loadTimer);backendRecords=data;ready=true;failed=false;render();renderMusic();
+  if($("editor-overlay").classList.contains("show")){
+    if(document.activeElement===$("edit-day"))loadDoor(editorDay);
+  }
+}};
+async function initialize(){
+  ready=false;failed=false;setStatus("Preparando la magia navideña…");clearTimeout(loadTimer);
+  loadTimer=setTimeout(()=>{if(!ready){failed=true;setStatus("No pudimos cargar las sorpresas guardadas.",true,true)}},8000);
+  try{
+    const result=await window.dataSdk.init(handler);
+    if(!result.isOk){clearTimeout(loadTimer);failed=true;setStatus("No pudimos conectar con las sorpresas guardadas.",true,true)}
+  }catch(e){clearTimeout(loadTimer);failed=true;setStatus("No pudimos conectar con las sorpresas guardadas.",true,true)}
+}
+render();initialize();restoreMedia();lucide.createIcons();
+setInterval(()=>{const c=context(),key=`${c.year}-${c.month}-${c.day}`;if(key!==lastDateKey){lastDateKey=key;render()}},15000);
+</script>
+ </body>
+</html>
